@@ -106,6 +106,18 @@ Four sprints ran from kickoff to target state. Before each task started, we set 
 AI-generated personas helped us choose where to look in the research. People, not personas, decided what it meant.
 {: .pull}
 
+The current-state workshop put the journey on the wall first: what happens before the application, then the application itself, stage by stage.
+
+<figure class="cs-fig">
+<img class="cs-shot" src="/assets/img/case-studies/generation-life/workshop-pre-application.webp" width="1070" height="840" loading="lazy" alt="Sticky notes on a wall under the heading Pre application: the website is generalised to advisers and customers, the application page is hard to find, the direct adviser path may be missed and the process is confusing, with ideas such as a log-in button that stays on screen and pre-filling existing client details">
+<figcaption>Before the application: the form is hard to find, the direct adviser path is easy to miss and the process is unclear. One clear front door, in the first release, answers these.</figcaption>
+</figure>
+
+<figure class="cs-fig cs-wide">
+<img class="cs-shot" src="/assets/img/case-studies/generation-life/workshop-whiteboard.webp" width="1988" height="1322" loading="lazy" alt="A whiteboard mapping the application in four stages, product selection and investor details, ownership and investment set-up, adviser details, declaration and sign-off, and ID verification, with sticky notes in a front stage row and a back stage row">
+<figcaption>The application, stage by stage: what advisers see above the line, what happens behind it below. The adviser's details are not pre-filled, advisers do not have all the information to hand, and signatures land in the wrong places. The first release answers each one.</figcaption>
+</figure>
+
 <figure class="cs-fig cs-wide">
 <img class="cs-shot" src="/assets/img/case-studies/generation-life/blueprint.webp" width="2000" height="838" loading="lazy" alt="The service blueprint: five actor lanes from adviser to operations, with one friction card expanded beside its target-state opportunity">
 <figcaption>The blueprint, live in a browser. Five actors, front stage to back stage. Each friction sits beside the opportunity that answers it.</figcaption>
