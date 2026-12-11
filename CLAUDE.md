@@ -195,6 +195,7 @@ short_title: "Short title for the browser tab and the breadcrumb trail"
 client: "Client name, as on the Work card"
 industry: "Industry, as on the Work card"
 year: 2026
+last_modified_at: 2026-12-20         # the day it goes live; update it when the case study changes (dates its sitemap entry, which would otherwise change on every build)
 role: "What Gianluca did, without overclaiming"
 summary: "One or two sentences for the hero and link previews."
 order: 6                          # position in the next-case-study chain

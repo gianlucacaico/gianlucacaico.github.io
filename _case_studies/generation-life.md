@@ -4,6 +4,7 @@ short_title: "Generation Life"
 client: "Generation Life"
 industry: "Financial services"
 year: 2026
+last_modified_at: 2026-12-11
 role: "Engagement lead, discovery and CX strategy"
 summary: "Agentic, evidence-led discovery for an investment bond application: every finding traced to its source, and a target state ready to slice into a roadmap."
 order: 1
