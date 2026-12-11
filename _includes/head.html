@@ -6,13 +6,18 @@
   {%- assign share_title = page.title %}
   {%- assign description = page.summary %}
   {%- assign og_type = "article" %}
+{%- elsif page.layout == "case-study" %}
+  {%- assign meta_title = page.short_title | append: " case study | Gianluca Caico" %}
+  {%- assign share_title = page.client | append: ": " | append: page.title %}
+  {%- assign description = page.summary %}
+  {%- assign og_type = "article" %}
 {%- else %}
   {%- assign meta_title = page.meta_title | default: site.title %}
   {%- assign share_title = meta_title %}
   {%- assign description = page.description | default: site.description %}
   {%- assign og_type = "website" %}
 {%- endif %}
-{%- comment -%} Link preview image: a post's own artwork, a page's share_image, or the homepage card. {%- endcomment -%}
+{%- comment -%} Link preview image: a post's own artwork, a page's or case study's share_image, or the homepage card. {%- endcomment -%}
 {%- if page.layout == "post" and page.image %}
   {%- assign share_image = "/assets/img/blog/" | append: page.image | append: ".jpg" %}
   {%- assign share_alt = page.image_alt %}

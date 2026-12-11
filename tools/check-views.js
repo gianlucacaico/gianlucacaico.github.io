@@ -46,6 +46,8 @@ const { LIVE, build, serveDir, liveMode, expectedMain, allViews } = require('./l
       seen.add(path);
       errors = [];
       const res = await page.goto(site + path + '?' + bust(), { waitUntil: 'networkidle' });
+      // Lazy images (case study screenshots) only load when scrolled to: load them now, so each one is checked.
+      await page.evaluate(() => Promise.all([...document.querySelectorAll('img[loading="lazy"]')].map((i) => { i.loading = 'eager'; return i.complete ? null : new Promise((ok) => { i.onload = i.onerror = ok; setTimeout(ok, 10000); }); })));
       const r = await page.evaluate(() => {
         const meta = (sel) => { const e = document.querySelector(sel); return e ? (e.content || e.href || '') : ''; };
         const main = document.querySelector('main[data-view]');
