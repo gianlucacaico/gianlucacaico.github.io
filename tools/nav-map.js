@@ -54,8 +54,10 @@ function serveSpaces(siteDir, dsDir) {
     if (dsDir && (p + '/').startsWith(DS)) { dir = dsDir; p = p.slice(DS.length - 1) || '/'; }
     if (p.endsWith('/')) p += 'index.html';
     let file = path.join(dir, p);
-    if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
-    if (!fs.existsSync(file) && fs.existsSync(file + '.html')) file += '.html';
+    const isFile = (f) => fs.existsSync(f) && fs.statSync(f).isFile();
+    // As on GitHub Pages: /x serves x.html even when a folder x/ also exists (/work beside the case studies in work/).
+    if (!isFile(file) && isFile(file + '.html')) file += '.html';
+    else if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
     let status = 200;
     if (!file.startsWith(dir) || !fs.existsSync(file)) { file = path.join(siteDir, '404.html'); status = 404; }
     res.writeHead(status, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream' });
@@ -71,7 +73,8 @@ function parentOf(p) {
   if (p === '/') return null;
   if (p === DS) return '/';
   const trimmed = p.endsWith('/') ? p.slice(0, -1) : p;
-  return trimmed.slice(0, trimmed.lastIndexOf('/') + 1);
+  const up = trimmed.slice(0, trimmed.lastIndexOf('/') + 1);
+  return up === '/work/' ? '/work' : up; // case studies (/work/<slug>) sit under the Work page, which has no closing slash
 }
 // Normalise an address to the page it lands on: no query, no index.html, no .html.
 function norm(p) {
@@ -141,7 +144,7 @@ function readPage() {
 // for the design system. Posts are written once, so they have none.
 function sourceOf(p, dsRepo) {
   if (spaceOf(p) === 'ds') return dsRepo ? { repo: dsRepo, file: ((p.slice(DS.length).replace(/\/$/, '')) || 'index') + '.html' } : null;
-  if (p.startsWith('/blog/') && p !== '/blog/') return null;
+  if ((p.startsWith('/blog/') && p !== '/blog/') || p.startsWith('/work/')) return null;
   return { repo: ROOT, file: (p === '/' ? 'index' : p === '/blog/' ? 'blog' : p.slice(1)) + '.html' };
 }
 // How the page's section count (its h2 headings) changed over every commit that touched it, oldest first.

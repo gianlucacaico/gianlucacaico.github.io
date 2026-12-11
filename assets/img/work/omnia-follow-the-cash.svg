@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 156" width="240" height="156" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><linearGradient id="ftc-fade" gradientUnits="userSpaceOnUse" x1="14" y1="0" x2="104" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0.42"/></linearGradient></defs>
+<path d="M14 54 C70 54 92 82 128 82" stroke="url(#ftc-fade)" stroke-width="5"/>
+<path d="M14 82 H128" stroke="url(#ftc-fade)" stroke-width="5"/>
+<path d="M30 106 C80 106 96 82 128 82" stroke="url(#ftc-fade)" stroke-width="5"/>
+<path d="M128 82 H260" stroke="#fff" stroke-width="8"/>
+<g fill="#0B3B4A" stroke="#fff" stroke-width="3"><circle cx="178" cy="82" r="8"/><circle cx="214" cy="82" r="8"/></g>
+<g stroke="rgba(255,255,255,0.4)" stroke-width="2"><path d="M178 64 V70"/><circle cx="178" cy="56" r="5"/><path d="M214 64 V70"/><circle cx="214" cy="56" r="5"/></g>
+<circle cx="250" cy="82" r="8" fill="#0B3B4A" stroke="rgba(255,255,255,0.45)" stroke-width="3"/>
+<circle cx="132" cy="82" r="19" fill="#FFB070"/>
+<circle cx="132" cy="82" r="12.5" stroke="#0B3B4A" stroke-opacity="0.35" stroke-width="2.5"/>
+</svg>

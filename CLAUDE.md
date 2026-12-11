@@ -42,7 +42,8 @@ One conversation, one change, one branch, one pull request.
 - GitHub Pages deploys automatically from `main` via the default "pages build and deployment" workflow (Jekyll on). A push is live in about a minute. Check progress with `gh run list -R gianlucacaico/gianlucacaico.github.io -L 3`.
 - Pages serves with `cache-control: max-age=600`, so add a query string such as `?v=<timestamp>` when checking a fresh deploy.
 - The site is built by Jekyll (GitHub Pages' standard plugins, production mode). Every page uses `_layouts/default.html`, which pulls in `_includes/head.html`, `nav.html` and `footer.html`; posts use `_layouts/post.html` on top. Never write `{{` or `{%` in copy, because Jekyll treats them as template code. Folders starting with `_` (`_layouts`, `_includes`, `_posts`) are never published as-is.
-- Addresses: `/` home, `/work`, `/blog/` (note the closing slash: `blog/` is also the folder holding the posts), `/blog/<slug>` for each post, `/sitemap.xml`, `/robots.txt` (both made by the jekyll-sitemap plugin) and `404.html` for missing pages. Old `#/...` addresses are redirected by a one-line script at the top of `_includes/head.html`.
+- Addresses: `/` home, `/work`, `/work/<slug>` for each case study, `/blog/` (note the closing slash: `blog/` is also the folder holding the posts), `/blog/<slug>` for each post, `/sitemap.xml`, `/robots.txt` (both made by the jekyll-sitemap plugin) and `404.html` for missing pages. Old `#/...` addresses are redirected by a one-line script at the top of `_includes/head.html`.
+- `/work` stays without a closing slash although `work/` is also the folder holding the case studies: GitHub Pages serves `work.html` before looking in a folder of the same name, and the tools' local servers copy that rule.
 - A post dated in the future is not published until the site is next built after that date (a build happens on every merge to `main`).
 - GitHub Pages also publishes `assets/css/style.css` from its default theme. Nothing uses it; leave it.
 - Jekyll turns loose `.md` files into public pages, so every new non-site file must be added to `exclude:` in `_config.yml` (dot-folders such as `.claude/` are already excluded).
@@ -62,6 +63,8 @@ One conversation, one change, one branch, one pull request.
 | `404.html` | "Page not found" page | Shown for missing addresses |
 | `_layouts/default.html` | Page shell: head, nav, page content, footer, script | Used in build |
 | `_layouts/post.html` | Post page: header, byline, body, author bio, next-post card | Used in build |
+| `_case_studies/<slug>.md` | One file per case study: details at the top, the story below | Yes, at `/work/<slug>` |
+| `_layouts/case-study.html` | Case study page: breadcrumb, outcome hero, details, Problem / Strategy / Action / Result cards, body, request button, next case study | Used in build |
 | `_includes/head.html` | Title, meta description, canonical, Open Graph and Twitter link preview tags (filled per page), old-address redirect, fonts, stylesheet | Used in build |
 | `_includes/nav.html` | Desktop floating nav and mobile tab bar; highlights the current section from the page's `nav:` setting | Used in build |
 | `_includes/footer.html` | Footer shared by every page: contact details, a site map (main pages, homepage sections, the two newest posts) and, in its bottom line, the link to the design system | Used in build |
@@ -71,13 +74,14 @@ One conversation, one change, one branch, one pull request.
 | `assets/img/` | Site photos as webp: `avatar`, `portrait`, `facilitating`, `personal` | Yes |
 | `assets/img/blog/` | Each post's artwork, made by `tools/art.js`: `<slug>.webp` (banner), `<slug>-sm.webp` (list thumbnail), `<slug>.jpg` (link preview) | Yes |
 | `assets/img/work/` | Each Work page project's pictogram (`<client>.svg`, 240x156), drawn to be cropped by its card | Yes |
-| `assets/img/share/` | Link preview images for the Work and Blog pages (`work.jpg`, `blog.jpg`), made by `tools/art.js` | Yes |
+| `assets/img/share/` | Link preview images for the Work and Blog pages (`work.jpg`, `blog.jpg`) and each case study (`case-<slug>.jpg`), made by `tools/art.js` | Yes |
+| `assets/img/case-studies/<slug>/` | Screenshots and photos used inside a case study, as webp | Yes |
 | `assets/og-image.jpg` | 1200x630 link preview image (portrait card) for the homepage, and for any page without its own | Yes |
 | `CNAME` | `gianlucacaico.com`. Never touch | Used by Pages |
 | `_config.yml` | Site settings: address, timezone, default link preview description, post addresses, sitemap, quote handling, files not to publish | No |
 | `CLAUDE.md` | This manual | No (excluded) |
 | `tools/` | Build, preview, comparison, artwork and health-check scripts | No (excluded) |
-| `tools/art/` | Source of the post and page artwork: one HTML file per image, plus shared `art.css` | No (excluded) |
+| `tools/art/` | Source of the post and page artwork: one HTML file per image, plus shared `art.css`; case study previews are `case-<slug>.html`, sharing `case-study.css` and `case-study.js` | No (excluded) |
 | `.claude/skills/` | Project slash commands: `/edit`, `/new-post`, `/preview`, `/health`, `/publish`, `/navigate`, `/navigator` | No (dot-folder) |
 | `.claude/agents/navigator.md` | The navigation agent: runs the `/navigate` sweep end to end and reports back. Starts only when Gianluca says so (`/navigator`) | No (dot-folder) |
 | `.claude/settings.json` | Claude Code project settings: asks Gianluca to approve every launch of the navigation agent | No (dot-folder) |
@@ -87,7 +91,7 @@ One conversation, one change, one branch, one pull request.
 Run from the repo root. The tools build the site with GitHub Pages' own Jekyll first (`bash tools/build.sh`, output in `tools/_site/`), so previews show exactly what GitHub will publish. In a fresh session the first build installs the builder and a local copy of the Inter font (a minute or two) unless the environment's setup script already has.
 
 - `node tools/preview.js [view...] [--section ID] [--full] [--only mobile|desktop] [--live]`
-  Screenshots at 390px (mobile) and 1280px (desktop), saved to `tools/previews/` (git-ignored). Views: `home`, `work`, `blog`, `blog/<slug>`, or `all` (found automatically from `_posts`). `--section` takes a section id (`writing`, `record`, `timeline`...) or any CSS selector. `--live` shoots the live site. Inter is served from a local copy so the font always renders; the tool warns if it does not, or if the expected view is not showing. Motion is reduced so screenshots are stable.
+  Screenshots at 390px (mobile) and 1280px (desktop), saved to `tools/previews/` (git-ignored). Views: `home`, `work`, `work/<slug>`, `blog`, `blog/<slug>`, or `all` (found automatically from `_posts` and `_case_studies`). Lazy images are loaded before the shot, so full-page screenshots are complete. `--section` takes a section id (`writing`, `record`, `timeline`...) or any CSS selector. `--live` shoots the live site. Inter is served from a local copy so the font always renders; the tool warns if it does not, or if the expected view is not showing. Motion is reduced so screenshots are stable.
   The mobile tab bar is fixed to the bottom of the screen, so it appears over section screenshots, as it would on a phone.
 - `bash tools/health.sh`: checks the live site (domain, www, http to https, link preview tags and image, project files not public, every published file matches `main` as built by Jekyll, CNAME intact, no em dashes, sitemap, still in step with the design system, then the full page check below).
 - `node tools/check-views.js [url | local]`: follows every internal link from the homepage (except the design system, which it only confirms answers) and checks each page (right view, images, no script errors, no em dashes, link preview tags pointing at the page's own address, link preview image loads), every in-page link target, every old `#/` redirect and the 404 page. `local` builds and checks the working copy.
@@ -119,13 +123,15 @@ Every page is `<!DOCTYPE html>` from `_layouts/default.html`: head (`_includes/h
 
 The footer's site map links to `#record`, `#practice`, `#timeline` and `#credentials` by their headings: if a section's id or heading changes, update `_includes/footer.html` too (the page check fails on a link with no target).
 
-**Work** (`work.html`, `<main id="view-work">`): `.page-head` with the animated `#ix` "From one insight to production" panel, then a filter `.seg.work-filter` (counts in `<small>`) and `.work-grid` of `.work-card`s (`data-industry="fs|health|energy|sport|saas"`; in `.work-art`: the `--art` industry colour, the project's pictogram `img.work-pic` filling the right side, the client name as text in `.big` top left, and the industry and year as plain text in `p.work-meta` bottom left; "Request the case study" mailto link). Case studies can later become their own collection of files in the same way as posts.
+**Work** (`work.html`, `<main id="view-work">`): `.page-head` with the animated `#ix` "From one insight to production" panel, then a filter `.seg.work-filter` (counts in `<small>`) and `.work-grid` of `.work-card`s (`data-industry="fs|health|energy|sport|saas"`; in `.work-art`: the `--art` industry colour, the project's pictogram `img.work-pic` filling the right side, the client name as text in `.big` top left, and the industry and year as plain text in `p.work-meta` bottom left; then a "Read the case study" link to `/work/<slug>` where a case study exists, otherwise a "Request the case study" mailto link). The two Omnia cards share the `--art-sport` colour and a "Professional services" filter (`data-industry="services"`).
+
+**Case studies** (`_case_studies/*.md` with `_layouts/case-study.html`, `<main id="case-<slug>">`, `nav: work` automatically): `header.cs-head` (breadcrumb trail Home / Work / `short_title`, also given to search engines), `.cs-hero` (the card's `--art` colour and pictogram, eyebrow, h1 title, `summary`, then `dl.cs-outcomes` from `outcomes`), `dl.cs-meta` (client, industry, year, role), `ol.cs-glance` (four cards from `glance`, linking to the sections), the `.prose.cs-prose` body, `.cs-ask` (mailto for the full case study), `.next-post` (next case study by `order`, wrapping round) and `.article-foot`. Link preview: `client: title` as og:title, `short_title` in the browser tab, `summary` as description, `share_image` and `share_alt` as the image.
 
 **Blog** (`blog.html`, `<main id="view-blog">`): `.page-head`, then generated from `_posts`: the newest non-archive post as `.post-feature` (its artwork fills `.post-art`), the other non-archive posts in `.writing.post-list`, and posts with `archive: true` under "From the archive".
 
 **Posts** (`_posts/*.md` with `_layouts/post.html`, `<main id="post-<slug>">`): `header.article-head` (breadcrumb trail `nav.crumbs`: Home / Blog / the post's `short_title`, also given to search engines as breadcrumb data; h1, byline, date, read time, topics, then the post's artwork as a `figure.article-hero` banner), `.prose` body, `.author` bio, `.next-post` card, `.article-foot` buttons.
 
-**Link previews**: `_includes/head.html` fills the title, description, canonical address, Open Graph and Twitter tags for each page. Home uses the site description in `_config.yml`; Work and Blog set `description` in their front matter; posts use their `title` (as og:title), `short_title` (browser tab) and `summary` (description), with `og:type` article. Preview images: each post uses its own artwork (`assets/img/blog/<image>.jpg`, from the post's `image` and `image_alt`); Work and Blog use `share_image` and `share_alt` from their front matter (`assets/img/share/`); the homepage, 404 and anything else use the portrait card `assets/og-image.jpg`.
+**Link previews**: `_includes/head.html` fills the title, description, canonical address, Open Graph and Twitter tags for each page. Home uses the site description in `_config.yml`; Work and Blog set `description` in their front matter; posts use their `title` (as og:title), `short_title` (browser tab) and `summary` (description), with `og:type` article; case studies do the same, with og:title `client: title`. Preview images: each post uses its own artwork (`assets/img/blog/<image>.jpg`, from the post's `image` and `image_alt`); Work, Blog and each case study use `share_image` and `share_alt` from their front matter (`assets/img/share/`); the homepage, 404 and anything else use the portrait card `assets/og-image.jpg`.
 
 **Navigation**: real links (`/`, `/work`, `/blog/`, `#contact`). Each page sets `nav: home|work|blog` in its front matter so the nav highlights the right tab (posts get `nav: blog` automatically). Links to homepage sections from other pages use `/#timeline`, `/#practice`.
 
@@ -177,6 +183,53 @@ A pull quote paragraph.
 - Apostrophes and quotes stay exactly as typed (no automatic curly quotes), and `--`/`---` never become dashes. Still never type an em dash.
 - Checks: `node tools/preview.js blog/<slug> --full`, `node tools/preview.js blog`, `node tools/preview.js home --section writing`, then `node tools/check-views.js local`.
 
+### Adding a case study (one file)
+
+Create `_case_studies/<slug>.md` and link its Work card's button to `/work/<slug>` ("Read the case study &rarr;", with `aria-label="Read the <client> case study"`). The sitemap, next-case-study links and link preview update themselves.
+
+```markdown
+---
+title: "The outcome, as a headline"
+short_title: "Short title for the browser tab and the breadcrumb trail"
+client: "Client name, as on the Work card"
+industry: "Industry, as on the Work card"
+year: 2026
+role: "What Gianluca did, without overclaiming"
+summary: "One or two sentences for the hero and link previews."
+order: 6                          # position in the next-case-study chain
+art: fs                           # the card's colour: fs, health, energy, sport or saas
+pic: <client>                     # the card's pictogram in assets/img/work
+outcomes:                         # up to four figures, shown in the hero
+  - value: "400+"
+    label: "what the figure means"
+glance:                           # one line each, shown as the four cards
+  problem: "..."
+  strategy: "..."
+  action: "..."
+  result: "..."
+share_image: /assets/img/share/case-<slug>.jpg
+share_alt: "Client case study: the title"
+# optional:
+# extra_link:                     (second button at the foot)
+#   label: "Read: dynamic blueprinting"
+#   url: /blog/dynamic-blueprinting
+---
+Problem
+{: .cs-step #problem}
+
+## A short headline
+
+Text, then diagrams. Repeat for Strategy (#strategy), Action (#action) and Result (#result).
+```
+
+How they are written (Gianluca's brief): outcome first, then problem, strategy, action and result (the Minto pyramid). Clear, simple language, short paragraphs, no filler. Every section shows the idea as a diagram or a screenshot so it can be understood without reading. The story must match his career as told on the homepage and Work page, use only figures from the source material, and never overclaim authorship (the EXD model rule above applies).
+
+- Diagrams are HTML blocks inside the Markdown, built from the case study components (below), copied from an existing case study, with a blank line before and after.
+- Screenshots go in `assets/img/case-studies/<slug>/` as webp, in `<figure class="cs-fig cs-wide"><img class="cs-shot" ... loading="lazy">` with a `figcaption`. The repo is public, so a screenshot is public as soon as the branch is pushed: never use a document marked confidential, people's names or photos, client logos (paint them out) or unreleased product names, and flag every screenshot for Gianluca's approval.
+- Leave out figures that make a client look bad (low scores, drop-off rates) unless Gianluca confirms they are cleared.
+- Link preview: copy `tools/art/case-nab.html` to `tools/art/case-<slug>.html`, change its details, run `node tools/art.js case-<slug>`.
+- Checks: `node tools/preview.js work/<slug> --full`, `node tools/preview.js work`, then `node tools/check-views.js local`.
+
 ### Post artwork (banner, thumbnail and link preview)
 
 Every post has one piece of artwork, used three ways: the banner under the post's title, the thumbnail in post lists (and the featured card on the blog page), and the image shown when the post is shared on LinkedIn, iMessage or Slack. They are illustrations drawn in the site's design system (ink background, violet, coral, amber and cyan colour fields, glass panels, Inter), each showing the post's actual idea, never stock photos.
@@ -197,7 +250,7 @@ A post without `image` still works: it shows no banner or thumbnail, the feature
 
 **Client names** (Work page cards) are text, not logos: `<span class="big">Client</span>`, 18px bold white, top left. Logos were tried and removed because there is no formal permission from the clients. Use a client's logo only with formal permission.
 
-Images: photos live in `assets/img/` and are linked with absolute paths (`/assets/img/avatar.webp`). New images go in `assets/img/` as webp; discuss any new image with Gianluca first. Post artwork lives in `assets/img/blog/` and is made with `tools/art.js` (above).
+Images: photos live in `assets/img/` and are linked with absolute paths (`/assets/img/avatar.webp`). New images go in `assets/img/` as webp; discuss any new image with Gianluca first. Post artwork lives in `assets/img/blog/` and is made with `tools/art.js` (above). Case study screenshots live in `assets/img/case-studies/<slug>/`.
 
 ### Reusable components (use these, do not invent new ones)
 
@@ -207,7 +260,8 @@ Images: photos live in `assets/img/` and are linked with absolute paths (`/asset
 - Segmented filter: `.seg.glass` with buttons `aria-pressed`, plus a `.filter-status` line. It scrolls sideways on phones, so it draws its glass on itself rather than with the `.glass` layers, which would scroll away and leave a hard edge.
 - Cards: `.work-card`, `.eng` (details), `.post-feature` (with `.post-art.has-img` when the post has artwork), `.writing article` (`.has-thumb` plus `.row-thumb` when the post has artwork), `.next-post`, `.cred-group`.
 - Post banner: `figure.article-hero` (in `_layouts/post.html`).
-- Breadcrumb trail: `nav.crumbs.back.glass` with an `ol` of links ending in the current page (`aria-current="page"`), shortened with an ellipsis if it does not fit. On posts only (Home / Blog / short title); the design system's kit has the same component.
+- Case study (in `_layouts/case-study.html` and the case study files): `.cs-hero` with `.cs-pic` and `dl.cs-outcomes`, `dl.cs-meta`, `ol.cs-glance`, `.cs-step` section labels (numbered automatically), `.cs-ask`. Diagrams: `.cs-fig` (add `.cs-wide` to break out of the text column), `.cs-shot` screenshot, `.cs-key` legend (`.pain`, `.move`, `.agent`, `.human`), `.cs-stages` (numbered journey stages, `--n` columns, with `.q`, `.pain`, `.move`, `.who`), `.cs-bars` (`--v` percentage), `.cs-compare` (before and after figures), `.cs-split` with `.cs-panel` (`.dark`), `.cs-ledger` (claims table, `tr.flag`, `tr.note`), `.cs-modes` (four ways of working), `.cs-board` (a panel with `.cs-board-head`; with `data-anim` and a `.cs-replay` button its `--i` children reveal in order when it scrolls into view), `.cs-model` (the EXD model grid) and `.cs-flowboard` (inputs to ledger to views). Reduced motion shows every board complete.
+- Breadcrumb trail: `nav.crumbs.back.glass` with an `ol` of links ending in the current page (`aria-current="page"`), shortened with an ellipsis if it does not fit. On posts (Home / Blog / short title) and case studies (Home / Work / short title); the design system's kit has the same component.
 - Work card art: `img.work-pic` (cropped pictogram, right side) and `p.work-meta` (industry and year as text, separated by a dot) inside `.work-art`.
 - Tags and chips: `.post-tags` (violet wash), `.tags` (grey), `.chip`, `.chip-g` (glass on art), `.soon`, `.spot-tag`.
 - Post body (`.prose`): `p.lead`, `h2`, `h3`, lists, `.pull` quote, `.stat-strip` (dark dl), `.callout` (dark stat card), `.flow` (step chips with arrows), `.roles` (three cards), `.defs` (definition pairs), `.pairs` (two-column list), `.t-fig`, `.source`, `.archive-note`, `hr`.
@@ -251,5 +305,7 @@ Merged pull requests: https://github.com/gianlucacaico/gianlucacaico.github.io/p
 
 - The Work and Blog page link preview descriptions were new copy in the clean-addresses pull request; Gianluca approved them there.
 - Client logos were tried on the Work page cards and replaced with client names as text: there is no formal permission from the clients to show their logos.
+
+- Case studies pull request (December 2026), pending Gianluca's confirmation: Omnia as a newly named client on the Work page; new figures (Generation Life 22% vs 90% straight-through, NAB $12–25m sized opportunity, 100%, 0 days and 8+, Follow the Cash 19 → 5 jobs and 6 manual steps); the screenshots (Generation Life blueprint, the public Bound engagement board, the NAB wall photo, the Protecht wireframes with logos, a customer name and an assistant's name painted out); and the mention of a restructure on the NAB page. Client-negative figures from the source decks were left out on purpose.
 
 Add anything spotted but not yet confirmed with Gianluca here.

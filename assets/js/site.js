@@ -113,7 +113,7 @@
     var btns = document.querySelectorAll('.work-filter button');
     var cards = document.querySelectorAll('.work-card');
     var status = document.querySelector('.work-status');
-    var labels = {fs:'financial services', health:'health', energy:'energy', sport:'sport', saas:'SaaS'};
+    var labels = {fs:'financial services', health:'health', energy:'energy', sport:'sport', saas:'SaaS', services:'professional services'};
     btns.forEach(function(b){
       b.addEventListener('click', function(){
         var f = b.getAttribute('data-filter'), shown = 0;
@@ -308,3 +308,20 @@
     sync();
   })();
 
+
+  // Case study boards: play once when they scroll into view, and again from the Replay button.
+  (function(){
+    var boards = document.querySelectorAll('[data-anim]');
+    if (!boards.length) return;
+    function play(b){ b.classList.remove('is-on'); void b.offsetWidth; b.classList.add('is-on'); }
+    boards.forEach(function(b){
+      b.classList.add('cs-armed'); // hide the steps only now the script can play them
+      var btn = b.querySelector('.cs-replay');
+      if (btn) btn.addEventListener('click', function(){ play(b); });
+    });
+    if (!('IntersectionObserver' in window)){ boards.forEach(play); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting){ play(e.target); io.unobserve(e.target); } });
+    }, {threshold: 0.25});
+    boards.forEach(function(b){ io.observe(b); });
+  })();

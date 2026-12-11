@@ -1,0 +1,14 @@
+/* Case study link previews: shared with tools/art/case-study.js. */
+.mesh{background:
+  radial-gradient(40% 50% at 12% 18%, rgba(99,91,255,0.2), transparent 70%),
+  radial-gradient(36% 46% at 60% 96%, rgba(235,93,118,0.1), transparent 70%);}
+.card-copy.cs{width:560px;}
+.cs-title{margin:0; font-size:44px; font-weight:700; letter-spacing:-0.03em; line-height:1.1; color:var(--ink);}
+.cs-figs{display:flex; gap:36px; margin:34px 0 0;}
+.cs-figs dt{font-size:38px; font-weight:800; letter-spacing:-0.03em; line-height:1; background:linear-gradient(100deg, var(--violet), var(--coral)); -webkit-background-clip:text; background-clip:text; color:transparent;}
+.cs-figs dd{margin:8px 0 0; max-width:210px; font-size:16px; font-weight:500; line-height:1.35; color:var(--muted);}
+.cs-art{position:absolute; left:684px; top:56px; width:460px; height:518px; border-radius:28px; overflow:hidden; background:var(--a); box-shadow:0 30px 60px rgba(10,37,64,0.18);}
+.cs-art img{position:absolute; right:0; top:50%; height:340px; width:auto; transform:translateY(-50%);}
+.cs-art b{position:absolute; left:34px; top:30px; font-size:34px; font-weight:700; letter-spacing:-0.02em; color:#fff;}
+.cs-art p{position:absolute; left:34px; bottom:28px; margin:0; display:flex; gap:10px; font-size:18px; font-weight:500; color:rgba(255,255,255,0.86);}
+.cs-art p span + span::before{content:"·"; margin-right:10px;}
