@@ -14,9 +14,7 @@ outcomes:
   - value: "Weeks → days"
     label: "journey mapping and synthesis, with agentic workflows"
   - value: "FY27"
-    label: "blueprint and roadmap fed into business planning"
-  - value: "$12–25m"
-    label: "conversion opportunity sized from existing demand"
+    label: "roadmap fed into planning and funding"
   - value: "8+"
     label: "self-serve templates for design and engineering squads"
 glance:
