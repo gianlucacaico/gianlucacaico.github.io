@@ -113,15 +113,17 @@ Result
 The client left with a working artefact still connected to its evidence, not a report. Seventeen problem themes became eight principles and sixteen opportunities, each one click from its source.
 
 <figure class="cs-fig cs-wide">
-<ol class="cs-stages" style="--n:6">
-<li><b>Get in</b><span class="q">Verified in seconds, one front door</span></li>
-<li><b>Hand over</b><span class="q">Support staff sign in as themselves</span></li>
-<li><b>Fill it</b><span class="q">Details pre-fill; nothing re-typed</span></li>
-<li><b>Verify once</b><span class="q">Identity confirmed once, and kept</span></li>
-<li><b>Fund it</b><span class="q">Submit now, provide details later</span></li>
-<li><b>Straight through</b><span class="q">Ops sees only the exception</span></li>
-</ol>
-<figcaption>The target-state journey, end to end. One sitting, mostly pre-filled.</figcaption>
+<img class="cs-shot" src="/assets/img/case-studies/generation-life/target-journey.webp" width="2000" height="925" loading="lazy" alt="The target-state storyboard: six steps in three gates, get in, fill it and get funded, from an adviser verified against the ASIC register to operations seeing only the exception">
+<figcaption>The target-state journey as a storyboard, from the final report. Four people, six steps, one sitting.</figcaption>
+</figure>
+
+<figure class="cs-fig cs-wide cs-embed">
+<div class="cs-embed-frame">
+<iframe src="/assets/embeds/generation-life-blueprint.html" title="Interactive target-state service blueprint for the investment bond application" loading="lazy"></iframe>
+<button type="button" class="cs-embed-cover" data-embed-open aria-expanded="false"><span class="btn-pill">Explore the live blueprint</span></button>
+<button type="button" class="btn-pill cs-embed-close" data-embed-close>Close full screen</button>
+</div>
+<figcaption class="cs-embed-bar"><span>The target-state blueprint itself, live. Open any card to see the opportunities it carries. Show retired reveals what the new journey removes.</span><button type="button" class="btn-ghost" data-embed-open aria-expanded="false">Open full screen</button></figcaption>
 </figure>
 
 We also reframed the goal. A four-minute application is a signal that effort has dropped, not the measure that pays. The real measures are cost to serve, straight-through processing, rework and adviser satisfaction.

@@ -325,3 +325,22 @@
     }, {threshold: 0.25});
     boards.forEach(function(b){ io.observe(b); });
   })();
+
+/* Case study embeds: open the live artefact full screen, and close it with the button or Esc */
+(function(){
+  document.querySelectorAll('.cs-embed').forEach(function(fig){
+    var opens = fig.querySelectorAll('[data-embed-open]');
+    var close = fig.querySelector('[data-embed-close]');
+    var last = null;
+    if (!close) return;
+    function set(on){
+      fig.classList.toggle('is-full', on);
+      document.documentElement.classList.toggle('cs-embed-lock', on);
+      opens.forEach(function(b){ b.setAttribute('aria-expanded', on ? 'true' : 'false'); });
+      if (on) close.focus(); else if (last) last.focus();
+    }
+    opens.forEach(function(b){ b.addEventListener('click', function(){ last = b; set(true); }); });
+    close.addEventListener('click', function(){ set(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && fig.classList.contains('is-full')) set(false); });
+  });
+})();

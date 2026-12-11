@@ -64,14 +64,8 @@ We framed every stage around the customer's job to be done, then named one strat
 {: .pull}
 
 <figure class="cs-fig cs-wide">
-<ol class="cs-stages" style="--n:5">
-<li><b>Discover</b><span class="q">See what fits, my way</span><em class="move">Guide from first touch</em></li>
-<li><b>Explore and select</b><span class="q">Compare with clear guidance</span><em class="move">One decision journey</em></li>
-<li><b>Commit</b><span class="q">Start without hesitation</span><em class="move">Close the intent gap</em></li>
-<li><b>Apply and activate</b><span class="q">A fast process that adapts to me</span><em class="move">One adaptive application</em></li>
-<li><b>Switch and fund</b><span class="q">Funded and using it from day one</span><em class="move">Opened, funded, active</em></li>
-</ol>
-<ul class="cs-key"><li class="move">Strategic move</li></ul>
+<img class="cs-shot" src="/assets/img/case-studies/nab/journey-moves.webp" width="2000" height="437" loading="lazy" alt="The consumer sales journey in five stages, each with the customer's job to be done and one strategic move: guide from first touch, one decision journey, close the intent gap, one adaptive application, and opened to funded to active to loyalty">
+<figcaption>The consumer sales journey from the engagement: each stage's job to be done, and the highest-leverage move for it.</figcaption>
 </figure>
 
 And one job for the organisation itself: own the end-to-end journey, so customers feel one coherent experience wherever they enter, and sales grow as a result.
@@ -89,6 +83,11 @@ Agentic workflows did the heavy lifting on mapping and synthesis, compressing we
 <div><dt>Delivery bridge</dt><dd>Opportunities turned into epics, sequenced by commercial and CX value, severity of friction and journey impact.</dd></div>
 <div><dt>Leadership map</dt><dd>Workshops and repeatable frameworks that kept teams aligned, and a clear line between what was in flight and what was unsolved.</dd></div>
 </dl>
+
+<figure class="cs-fig">
+<img class="cs-shot" src="/assets/img/case-studies/nab/opportunity-matrix.webp" width="988" height="570" loading="lazy" alt="Workshop sticky notes placed on a matrix of value against severity, under the heading: prioritised new opportunity areas, based on what's still not covered">
+<figcaption>Prioritising in the room: new opportunity areas placed by value and by how severe the problem is today.</figcaption>
+</figure>
 
 <figure class="cs-fig cs-wide">
 <img class="cs-shot dark" src="/assets/img/case-studies/nab/blueprint-wall.webp" width="1800" height="943" loading="lazy" alt="The target-state opportunity map printed and hung on a wall: six journey stages, customer moments, the leak at each stage and the epics beneath">

@@ -989,6 +989,47 @@
   @keyframes cs-grow{from{transform:scaleX(0);} to{transform:scaleX(1);}}
   @keyframes cs-flag{0%, 100%{box-shadow:0 0 0 0 rgba(235,93,118,0);} 50%{box-shadow:0 0 0 4px rgba(235,93,118,0.2);}}
 
+  /* Service blueprint (.cs-blueprint): a table of jobs (columns) by layers (rows), with the
+     lines of interaction and visibility between layers. Rows are told apart by tint, never by
+     an accent line. On phones it scrolls sideways and the layer names stay pinned on the left. */
+  .cs-blueprint{overflow-x:auto; border:1px solid var(--border); border-radius:16px; background:#fff; -webkit-overflow-scrolling:touch;}
+  .cs-blueprint:focus-visible{outline:2px solid var(--violet); outline-offset:3px;}
+  .cs-blueprint table{width:100%; min-width:980px; border-collapse:separate; border-spacing:0; table-layout:fixed; font-size:0.8rem; line-height:1.42;}
+  .cs-blueprint col.lane{width:128px;}
+  .cs-blueprint th, .cs-blueprint td{padding:12px 12px; text-align:left; vertical-align:top; border-bottom:1px solid var(--border);}
+  .cs-blueprint thead th{padding:14px 12px; background:var(--ink); color:#fff; font-size:0.8rem; font-weight:700; line-height:1.3; border-bottom:0;}
+  .cs-blueprint thead th small{display:block; margin-bottom:4px; font-size:0.7rem; font-weight:800; letter-spacing:0.08em; color:var(--muted-on-ink);}
+  .cs-blueprint tbody th{position:sticky; left:0; z-index:1; background:#fff; font-size:0.7rem; font-weight:800; letter-spacing:0.07em; text-transform:uppercase; color:var(--muted); box-shadow:1px 0 0 var(--border);}
+  .cs-blueprint thead th:first-child{position:sticky; left:0; z-index:2; font-size:0.7rem; font-weight:800; letter-spacing:0.07em; text-transform:uppercase; color:var(--muted-on-ink);}
+  .cs-blueprint ul{margin:0; padding:0; list-style:none;}
+  .prose .cs-blueprint li{margin:0 0 6px; padding-left:12px; position:relative; font-size:0.8rem; line-height:1.42; color:#1E3350;}
+  .prose .cs-blueprint li:last-child{margin-bottom:0;}
+  .cs-blueprint li::before{content:""; position:absolute; left:0; top:0.6em; width:4px; height:4px; border-radius:50%; background:var(--faint);}
+  .cs-blueprint tr.bp-back td, .cs-blueprint tr.bp-back th{background:var(--panel);}
+  .cs-blueprint tr.bp-impact td, .cs-blueprint tr.bp-impact th{background:linear-gradient(rgba(235,93,118,0.08), rgba(235,93,118,0.08)), #fff;}
+  .cs-blueprint tr.bp-impact th{color:var(--text);}
+  .cs-blueprint tr.bp-fix td, .cs-blueprint tr.bp-fix th{background:linear-gradient(var(--violet-wash), var(--violet-wash)), #fff; border-bottom:0;}
+  .cs-blueprint tr.bp-fix th{color:var(--violet-deep);}
+  .prose .cs-blueprint tr.bp-fix li{color:var(--ink); font-weight:600;}
+  .cs-blueprint tr.bp-fix li::before{background:var(--violet);}
+  .cs-blueprint tr:has(+ tr.bp-line) > *{border-bottom:0;} /* the line replaces the row border */
+  .cs-blueprint tr.bp-line td{padding:0; height:0; border-bottom:0; border-top:1px dashed var(--faint); background:transparent;}
+  .cs-blueprint tr.bp-line td span{position:sticky; left:12px; z-index:3; display:inline-block; vertical-align:top; transform:translateY(-50%); padding:0 8px; background:#fff; font-size:0.66rem; font-weight:700; line-height:1; letter-spacing:0.08em; text-transform:uppercase; color:var(--faint);}
+  .cs-blueprint tr.bp-line + tr td, .cs-blueprint tr.bp-line + tr th{padding-top:10px;}
+
+  /* Embedded artefact (.cs-embed): a live page in a frame, with a full-screen mode. On phones a
+     cover opens it full screen, so the frame never traps the page's own scrolling. */
+  .cs-embed-frame{position:relative; height:640px; overflow:hidden; border:1px solid var(--border); border-radius:16px; background:var(--panel); box-shadow:0 18px 40px rgba(10,37,64,0.12);}
+  .cs-embed-frame iframe{display:block; width:100%; height:100%; border:0;}
+  .cs-fig .cs-embed-bar{display:flex; align-items:flex-start; justify-content:space-between; gap:12px 24px; max-width:none;}
+  .cs-embed-bar span{max-width:680px;}
+  .cs-embed-bar .btn-ghost{flex:0 0 auto; font-family:inherit; cursor:pointer;}
+  .cs-embed-cover, .cs-embed-close{display:none;}
+  .cs-embed.is-full .cs-embed-frame{position:fixed; inset:0; z-index:1000; height:auto; border:0; border-radius:0; box-shadow:none;}
+  .cs-embed.is-full .cs-embed-close{display:inline-flex; position:fixed; right:16px; bottom:16px; z-index:1001; font-family:inherit; cursor:pointer; box-shadow:0 10px 24px rgba(10,37,64,0.25);}
+  .cs-embed.is-full .cs-embed-cover{display:none !important;}
+  html.cs-embed-lock, html.cs-embed-lock body{overflow:hidden;}
+
   @media (max-width:1000px){
     .cs-glance{grid-template-columns:repeat(2, minmax(0, 1fr));}
     .cs-glance li:nth-child(3)::before{display:none;}
@@ -1020,6 +1061,12 @@
     .cs-bars div{grid-template-columns:1fr 48px; gap:6px 12px;}
     .cs-bars span{grid-column:1 / -1;}
     .cs-board{padding:16px; margin-left:-6px; margin-right:-6px;}
+    .cs-blueprint table{min-width:900px;}
+    .cs-blueprint col.lane{width:96px;}
+    .cs-embed-frame{height:440px;}
+    .cs-embed-bar{flex-direction:column;}
+    .cs-embed-bar .btn-ghost{display:none;}
+    .cs-embed-cover{display:flex; position:absolute; inset:0; z-index:1; align-items:flex-end; justify-content:center; width:100%; padding:20px; border:0; background:linear-gradient(180deg, rgba(10,37,64,0) 35%, rgba(10,37,64,0.6)); font-family:inherit; cursor:pointer;}
   }
   @media (max-width:640px){
     .cs-glance{grid-template-columns:1fr; gap:8px;}

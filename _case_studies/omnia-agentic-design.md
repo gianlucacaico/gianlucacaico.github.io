@@ -112,6 +112,11 @@ Three pieces of infrastructure made the model real.
 
 Then we made it teachable: animated boards that explain the model in a minute, and the same boards used to brief clients before an engagement starts.
 
+<figure class="cs-fig cs-wide">
+<img class="cs-shot" src="/assets/img/case-studies/omnia-agentic-design/evidence-ledger.webp" width="2000" height="713" loading="lazy" alt="An animated board, the evidence ledger: inputs are classified into sourced claims, contradictions are flagged, and current and future state views are rendered for a person to review">
+<figcaption>One of the teaching boards, the evidence ledger, at the end of its animation. Each panel is marked human, augmentation or agency.</figcaption>
+</figure>
+
 Result
 {: .cs-step #result}
 
