@@ -127,7 +127,7 @@ Result
 
 **Status: in use on live engagements, with a person deciding at every stage.**
 
-The week-to-a-day saving is not limited to blueprints. Once the reusable set-up is in place (AI instructions, automated checks, workflows and templates), synthesising 20 customer interviews drops from a week to a day too.
+The week-to-a-day saving is not limited to blueprints. Synthesising 20 customer interviews drops from a week to a day too. That holds once the reusable set-up is in place: AI instructions, automated checks, workflows and templates.
 
 The same approach sped up other engagements too.
 
