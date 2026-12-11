@@ -1,31 +1,35 @@
 ---
-title: "A target state built on 400+ sourced claims, in four weeks"
+title: "A plan to take the manual work out of advised applications"
 short_title: "Generation Life"
 client: "Generation Life"
+work_type: "Service design discovery"
 industry: "Financial services"
 year: 2026
 last_modified_at: 2026-12-11
 role: "Engagement lead, discovery and CX strategy"
-summary: "Agentic, evidence-led discovery for an investment bond application: every finding traced to its source, and a target state ready to slice into a roadmap."
+role_detail: "Team of [TBC: team size]. Worked with financial advisers, operations staff and [TBC: client roles]. Decisions I owned: [TBC]."
+summary: "Generation Life now has an evidence-backed plan to cut the manual work behind advised applications, where only 22% went straight through."
 order: 1
 art: fs
 pic: generation-life
 outcomes:
-  - value: "400+"
-    label: "sourced claims in four weeks"
-  - value: "108"
-    label: "at fact confidence"
-  - value: "16"
-    label: "target-state opportunities, each traced to its evidence"
-  - value: "8"
-    label: "design principles across three pillars"
+  - status: "Delivered"
+    value: "16"
+    label: "target-state opportunities and 8 design principles, each traced to its evidence"
+  - status: "Decided"
+    value: "1 baseline"
+    label: "one agreed definition of straight-through, where there had been two"
+  - status: "Delivered"
+    value: "400+"
+    label: "sourced findings in four weeks"
 glance:
-  problem: "The application looked digital. Behind it, most advised applications still needed a person."
-  strategy: "Run discovery as an evidence system: one ledger, every claim sourced, blueprints rendered from it."
-  action: "Workshops, adviser interviews and an ops shadow day, classified by agents and judged by people."
-  result: "A living target-state blueprint, eight principles and a first slice for delivery."
+  outcomes: "A target-state plan with 16 opportunities and 8 principles, built on 400+ sourced findings."
+  problem: "Advisers saw a digital application. Behind it, only 22% went straight through without a person stepping in."
+  strategy: "Keep every finding in one shared list with its source, and draw the blueprints from that list."
+  action: "Workshops, adviser interviews and a day with operations. AI agents sorted the evidence; people judged it."
+  result: "[TBC: status]. A live target-state blueprint and a first release, ready to build."
 share_image: /assets/img/share/case-generation-life.jpg
-share_alt: "Generation Life case study: a target state built on 400+ sourced claims, in four weeks"
+share_alt: "Generation Life case study: a plan to take the manual work out of advised applications"
 extra_link:
   label: "Read: dynamic blueprinting"
   url: /blog/dynamic-blueprinting
@@ -35,9 +39,9 @@ Problem
 
 ## A polished front hid a manual back office
 
-Generation Life leads its category with a product advisers rate and genuine white-glove service. Its adviser application looked digital. It did not behave that way.
+By the business's own definition, only 22% of advised applications went straight through, handled start to finish with no one stepping in. That is about one in five. The rest needed a person to check, re-key or chase them, and that cost grows with every new application.
 
-By the business's own definition, about one in five advised applications went straight through. The rest needed a person to check, re-key or chase. That cost grows with every new application.
+Generation Life leads its category, with a product advisers rate and genuine white-glove service. Its adviser application looked digital, but behind the screen most of the work was still done by hand.
 
 <figure class="cs-fig">
 <div class="cs-split">
@@ -58,22 +62,21 @@ By the business's own definition, about one in five advised applications went st
 Strategy
 {: .cs-step #strategy}
 
-## Make the evidence the deliverable
+## Every finding traced to its source
 
-A static blueprint is out of date the day after sign-off. So we treated discovery as a system: every input lands in one ledger, each finding becomes one sourced claim, and the blueprints are views rendered from it.
+We kept every finding in one shared list, each with its source, and drew the blueprints from that list. That list is the evidence ledger. Because the blueprints are drawn from it, they update when the evidence does: that is dynamic blueprinting. A blueprint drawn by hand is out of date the day after sign-off.
 
-Contradictions are flagged, never smoothed over. That rule surfaced the biggest finding of the engagement.
+Contradictions are flagged, never smoothed over. That rule surfaced the biggest finding of the engagement: the business had two definitions of straight-through.
 
 <figure class="cs-fig">
 <table class="cs-ledger">
 <tr><th>Claim</th><th>Type</th><th>Source</th></tr>
 <tr><td>Advisers re-key client data into three systems</td><td><span class="t">Fact</span></td><td>Adviser interview</td></tr>
-<tr class="flag"><td>About one in five advised applications are straight-through</td><td><span class="t">Fact</span></td><td>Submissions data</td></tr>
+<tr class="flag"><td>22% of advised applications are straight-through</td><td><span class="t">Fact</span></td><td>Submissions data</td></tr>
 <tr class="flag"><td>"Straight-through" applications are still checked and followed up by hand</td><td><span class="t">Fact</span></td><td>Ops shadow day</td></tr>
 <tr><td>Digital ID verification fails about half the time</td><td><span class="t h">Hypothesis</span></td><td>Adviser interview</td></tr>
-<tr class="note"><td colspan="3">Both flagged claims are true: two definitions of straight-through. One was agreed and became the baseline.</td></tr>
 </table>
-<figcaption>How the ledger reads, with rows drawn from the engagement. A number without lineage is an opinion.</figcaption>
+<figcaption>How the ledger reads, with rows drawn from the engagement. Both flagged claims are true, because there were two definitions of straight-through. One was agreed and became the baseline.</figcaption>
 </figure>
 
 Action
@@ -81,7 +84,9 @@ Action
 
 ## Agents classify. People decide.
 
-Four sprints, from kickoff to target state. Every task was given a mode before it started: a person, a rule, a person with an agent, or an agent within set bounds. A human gate closed every sprint.
+AI agents sorted the evidence; people decided what it meant and signed off every sprint.
+
+Four sprints ran from kickoff to target state. Before each task started, we set who would do it: a person (human), a rule (automation), a person with an AI assistant (augmentation) or an AI agent within set limits (agency).
 
 <figure class="cs-fig cs-wide">
 <ol class="cs-stages" style="--n:4">
@@ -90,15 +95,15 @@ Four sprints, from kickoff to target state. Every task was given a mode before i
 <li><b>Research</b><span class="q">Adviser interviews and an ops shadow day</span><em class="move">Hypotheses, not conclusions</em></li>
 <li><b>Define</b><span class="q">Target-state workshop, updated in the room</span><em class="move">Executive showcase</em></li>
 </ol>
-<ul class="cs-key"><li class="move">What the human gate signed off</li></ul>
+<ul class="cs-key"><li class="move">What a person signed off to close the sprint</li></ul>
 </figure>
 
 <figure class="cs-fig cs-wide">
 <img class="cs-shot" src="/assets/img/case-studies/generation-life/engagement-board.webp" width="2000" height="962" loading="lazy" alt="The engagement board: four sprints across definition, classification, execution, review and record lanes, each task marked human, automation, augmentation or agency">
-<figcaption>How it actually ran. Each task carries its mode; every stage writes to the record.</figcaption>
+<figcaption>How it actually ran: each task labelled with its mode, and every stage added to the record.</figcaption>
 </figure>
 
-An AI persona panel helped decide where to look in the research. It never decided what to conclude.
+AI-generated personas helped us choose where to look in the research. People, not personas, decided what it meant.
 {: .pull}
 
 <figure class="cs-fig cs-wide">
@@ -111,7 +116,9 @@ Result
 
 ## A target state the business can defend, and build
 
-The client left with a working artefact still connected to its evidence, not a report. Seventeen problem themes became eight principles and sixteen opportunities, each one click from its source.
+**Status: [TBC: for example first release in delivery, or designed only].**
+
+The client left with a working blueprint still connected to its evidence, not a report. Seventeen problem themes became eight principles and sixteen opportunities, each one click from its source.
 
 <figure class="cs-fig cs-wide">
 <img class="cs-shot" src="/assets/img/case-studies/generation-life/target-journey.webp" width="2000" height="925" loading="lazy" alt="The target-state storyboard: six steps in three gates, get in, fill it and get funded, from an adviser verified against the ASIC register to operations seeing only the exception">
@@ -130,6 +137,8 @@ The client left with a working artefact still connected to its evidence, not a r
 We also reframed the goal. A four-minute application is a signal that effort has dropped, not the measure that pays. The real measures are cost to serve, straight-through processing, rework and adviser satisfaction.
 
 <div class="cs-split">
-<div class="cs-panel dark"><p class="k">First slice</p><h3>Highest leverage, lowest risk</h3><ul><li>One clear front door</li><li>Pre-fill from the adviser's CRM</li><li>Submit now, provide details later</li><li>Guided estate planning</li><li>Inline ID checks and guided signing</li></ul></div>
+<div class="cs-panel dark"><p class="k">First release</p><h3>Highest leverage, lowest risk</h3><ul><li>One clear front door</li><li>Pre-fill from the adviser's CRM</li><li>Submit now, provide details later</li><li>Guided estate planning</li><li>Inline ID checks and guided signing</li></ul></div>
 <div class="cs-panel"><p class="k">Later phases</p><h3>Deeper platform automation</h3><ul><li>Self-serve servicing</li><li>Live status for advisers</li><li>Back-office automation</li><li>Straight-through at scale</li></ul></div>
 </div>
+
+**What happened next:** [TBC: what happened after the engagement].
