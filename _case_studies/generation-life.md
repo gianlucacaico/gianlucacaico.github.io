@@ -1,5 +1,5 @@
 ---
-title: "A plan to take the manual work out of advised applications"
+title: "A four-minute brief became a lower-risk application"
 short_title: "Generation Life"
 client: "Generation Life"
 work_type: "Service design discovery"
@@ -7,29 +7,29 @@ industry: "Financial services"
 year: 2026
 last_modified_at: 2026-12-11
 role: "Engagement lead, discovery and CX strategy"
-role_detail: "Team of [TBC: team size]. Worked with financial advisers, operations staff and [TBC: client roles]. Decisions I owned: [TBC]."
-summary: "Generation Life now has an evidence-backed plan to cut the manual work behind advised applications, where only 22% went straight through."
+role_detail: "Worked with financial advisers, operations staff and Generation Life's executives."
+summary: "Generation Life asked for a four-minute digital application. The evidence led to a resequenced application and operational uplift that de-risks the process."
 order: 1
 art: fs
 pic: generation-life
 outcomes:
   - status: "Delivered"
-    value: "16"
-    label: "target-state opportunities and 8 design principles, each traced to its evidence"
-  - status: "Decided"
-    value: "1 baseline"
-    label: "one agreed definition of straight-through, where there had been two"
+    value: "3 stages"
+    label: "a resequenced application: get in, fill it, get funded"
   - status: "Delivered"
-    value: "400+"
-    label: "sourced findings in four weeks"
+    value: "Lower risk"
+    label: "operational uplift: ID checks and signing built into the application, so operations see only the exceptions"
+  - status: "Delivered"
+    value: "16"
+    label: "opportunities and 8 design principles, each traced to its evidence"
 glance:
-  outcomes: "A target-state plan with 16 opportunities and 8 principles, built on 400+ sourced findings."
-  problem: "Advisers saw a digital application. Behind it, only 22% went straight through without a person stepping in."
+  outcomes: "A resequenced application and operational uplift that de-risks it, built on 400+ sourced findings."
+  problem: "The brief was a four-minute digital application. Behind the screen, only 22% of advised applications went straight through."
   strategy: "Keep every finding in one shared list with its source, and draw the blueprints from that list."
   action: "Workshops, adviser interviews and a day with operations. AI agents sorted the evidence; people judged it."
-  result: "[TBC: status]. A live target-state blueprint and a first release, ready to build."
+  result: "Handed over: a live target-state blueprint, 16 opportunities and a first release ready to slice into a roadmap."
 share_image: /assets/img/share/case-generation-life.jpg
-share_alt: "Generation Life case study: a plan to take the manual work out of advised applications"
+share_alt: "Generation Life case study: a four-minute brief became a lower-risk application"
 extra_link:
   label: "Read: dynamic blueprinting"
   url: /blog/dynamic-blueprinting
@@ -37,9 +37,9 @@ extra_link:
 Problem
 {: .cs-step #problem}
 
-## A polished front hid a manual back office
+## A four-minute form would not fix a manual back office
 
-By the business's own definition, only 22% of advised applications went straight through, handled start to finish with no one stepping in. That is about one in five. The rest needed a person to check, re-key or chase them, and that cost grows with every new application.
+Generation Life asked for a four-minute digital application for advisers. The evidence showed the bigger problem sat behind the screen. By the business's own definition, only 22% of advised applications went straight through, handled start to finish with no one stepping in. The rest needed a person to check, re-key or chase them, and that cost grows with every new application.
 
 Generation Life leads its category, with a product advisers rate and genuine white-glove service. Its adviser application looked digital, but behind the screen most of the work was still done by hand.
 
@@ -114,9 +114,11 @@ AI-generated personas helped us choose where to look in the research. People, no
 Result
 {: .cs-step #result}
 
-## A target state the business can defend, and build
+## A resequenced application that takes risk out of the process
 
-**Status: [TBC: for example first release in delivery, or designed only].**
+The four-minute target led to two bigger changes. The application was resequenced into three stages: get in, fill it, get funded. And operations got an uplift that de-risks the process: ID checks and signing are built into the application, so operations see only the exceptions.
+
+**Status: handed over, with a first release ready to slice into a roadmap.**
 
 The client left with a working blueprint still connected to its evidence, not a report. Seventeen problem themes became eight principles and sixteen opportunities, each one click from its source.
 
@@ -134,11 +136,9 @@ The client left with a working blueprint still connected to its evidence, not a 
 <figcaption class="cs-embed-bar"><span>The target-state blueprint itself, live. Open any card to see the opportunities it carries. Show retired reveals what the new journey removes.</span><button type="button" class="btn-ghost" data-embed-open aria-expanded="false">Open full screen</button></figcaption>
 </figure>
 
-We also reframed the goal. A four-minute application is a signal that effort has dropped, not the measure that pays. The real measures are cost to serve, straight-through processing, rework and adviser satisfaction.
+The four-minute target still matters, as a signal that effort has dropped. But it is not the measure that pays. The real measures are cost to serve, straight-through processing, rework and adviser satisfaction.
 
 <div class="cs-split">
 <div class="cs-panel dark"><p class="k">First release</p><h3>Highest leverage, lowest risk</h3><ul><li>One clear front door</li><li>Pre-fill from the adviser's CRM</li><li>Submit now, provide details later</li><li>Guided estate planning</li><li>Inline ID checks and guided signing</li></ul></div>
 <div class="cs-panel"><p class="k">Later phases</p><h3>Deeper platform automation</h3><ul><li>Self-serve servicing</li><li>Live status for advisers</li><li>Back-office automation</li><li>Straight-through at scale</li></ul></div>
 </div>
-
-**What happened next:** [TBC: what happened after the engagement].
