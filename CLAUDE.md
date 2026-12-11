@@ -18,8 +18,10 @@ This file is not published (see `_config.yml`). Keep it current whenever the str
 ## Content rules
 
 - **Australian English** (organisation, centred, programme where already used, colour, prioritise).
-- **Never use em dashes** anywhere: copy, metadata, commit messages, code comments. Use a colon, comma, full stop or "to" instead. En dashes (`&ndash;`) are used only in date and number ranges, as on the site today.
+- **Never use em dashes** anywhere: copy, metadata, commit messages, code comments. Use a colon, comma, full stop or "to" instead.
+- **Ranges use "to"**, dates included: "2024 to 2026", "Oct 2022 to present", "~20 to 30%" (Gianluca's rule, December 2026). No en dashes in copy either.
 - **Voice** for posts and new copy: bold, strategic, evidence-led, outcome-first, short paragraphs, plain language. The `gianluca-thought-leadership-voice` skill, if available, captures this voice.
+- **Plain words over jargon** (December 2026, for a design leader or talent partner skimming on a phone): "A person decides" and "Agents prepare", not "human gate" and "agentic lane"; "ongoing partnership", not "trusted partner"; "finding" with "its source", not "atomic claim" or "lineage". Keep "evidence ledger" and "dynamic blueprinting", but explain each once per page. Lead with agentic AI only where it is central to the story (Generation Life, Omnia agentic design); elsewhere lead with the service design, CX or operating model work, and give AI one mention where it helped. Card and timeline headings say what kind of work it was.
 - **Accuracy over flattery.** The experience design approach builds on the industry-standard double diamond and human-centred design. Gianluca helped Bound's team sharpen the agentic roles within it; he did not create the model. Never overclaim authorship, results or roles.
 - **Messaging in metadata and evergreen copy must age well**: no "14 years" or other dated figures there. The homepage hero is the exception; Gianluca reviews it himself.
 - **Bylines and bios by date:** posts dated 2025 onwards use the byline "Gianluca Caico, Omnia Enterprise", and their author bio describes Bound as "part of Omnia Enterprise within The Omnia Collective". Posts before 2025 keep the plain "Gianluca Caico" byline and their existing bio.
@@ -114,8 +116,8 @@ Every page is `<!DOCTYPE html>` from `_layouts/default.html`: head (`_includes/h
 **Home** (`index.html`, `<main id="view-home">`), sections in order:
 - `.hero`: eyebrow, h1 with `.grad-word`, `.lede`, CTA row, portrait (`.hero-photo`, glass `.name-tag`), `.brands` "Partnered with" list. The hero h1 ("Over 14 years...") is the one place a dated figure is allowed.
 - `.pov` (dark): facilitating photo plus approach statement.
-- `#record`: "Outcomes I've driven" stat grid (`.record dl > dt/dd`).
-- `#practice`: "What I help with", the EXD agentic design thinking model. Three `.practice-points`, an interactive model (`.m-node` pills and diamonds) controlling `.m-panel`s with Outcome / Human gate / Agentic lane `.m-lane`s.
+- `#record`: "Outcomes I've driven", seven outcomes in Gianluca's own words as a list (`.record.record-list dl > dt/dd`: an arrow, the result in bold, how in grey). Keep his wording exactly.
+- `#practice`: "What I help with", labelled "Service design and CX leadership". Three `.practice-points` (problems he solves, each with an example from a case study), then the EXD model as how he delivers it: an interactive model (`.m-node` pills and diamonds) controlling `.m-panel`s with Outcome / A person decides / Agents prepare `.m-lane`s.
 - `#spotlight`: Dynamic blueprinting four-step tabs (`.fw-step` / `.fw-panel`), `.ev-outcomes`, `.ev-quote`.
 - `#stack`: Tech ecosystem orbit (`.orbit-node` buttons with `data-name/phase/step/role`).
 - `#timeline`: Career timeline (`.tl-row`), Bound engagements in `.bracket` with filter `.seg` and `<details class="eng" data-tags="ai growth platform">` cards, earlier roles in `.tl-more`, `.parallel` freelance row.
@@ -124,9 +126,9 @@ Every page is `<!DOCTYPE html>` from `_layouts/default.html`: head (`_includes/h
 
 The footer's site map links to `#record`, `#practice`, `#timeline` and `#credentials` by their headings: if a section's id or heading changes, update `_includes/footer.html` too (the page check fails on a link with no target).
 
-**Work** (`work.html`, `<main id="view-work">`): `.page-head` with the animated `#ix` "From one insight to production" panel, then a filter `.seg.work-filter` (counts in `<small>`) and `.work-grid` of `.work-card`s (`data-industry="fs|health|energy|sport|saas"`; in `.work-art`: the `--art` industry colour, the project's pictogram `img.work-pic` filling the right side, the client name as text in `.big` top left, and the industry and year as plain text in `p.work-meta` bottom left; then a "Read the case study" orange button (`a.work-cta.work-cta-read`) to `/work/<slug>` where a case study exists, otherwise a "Request the case study" mailto link as violet text (`a.work-cta`)). The two Omnia cards share the `--art-sport` colour and a "Professional services" filter (`data-industry="services"`).
+**Work** (`work.html`, `<main id="view-work">`): `.page-head` (heading, lede and a capability line) with the animated `#ix` "From one insight to production" panel, then a filter `.seg.work-filter` (counts in `<small>`) and two `.work-group`s, each a `.section-head` h2 and its own `.work-grid`: "Full case studies" (the published case studies, in `order`) and "Work I talk through in conversation" (Westpac, Bupa, AGL, AFL, with a `.section-intro`). The filter works across both groups and hides a group it leaves empty. Each grid holds `.work-card`s (`data-industry="fs|health|energy|sport|saas"`; in `.work-art`: the `--art` industry colour, the project's pictogram `img.work-pic` filling the right side, the client name as text in `.big` top left, and the industry and year as plain text in `p.work-meta` bottom left; then a "Read the case study" orange button (`a.work-cta.work-cta-read`) to `/work/<slug>` where a case study exists, otherwise a conversation offer as a violet text mailto link (`a.work-cta`, subject "Conversation: <client>"): "Happy to talk it through", or for work under NDA "Delivered under NDA. Happy to talk through the approach and outcomes in conversation" (Westpac)). The two Omnia cards share the `--art-sport` colour and a "Professional services" filter (`data-industry="services"`).
 
-**Case studies** (`_case_studies/*.md` with `_layouts/case-study.html`, `<main id="case-<slug>">`, `nav: work` automatically): `header.cs-head` (breadcrumb trail Home / Work / `short_title`, also given to search engines), `.cs-hero` (the card's `--art` colour and pictogram, eyebrow, h1 title, `summary`, then `dl.cs-outcomes` from `outcomes`), `dl.cs-meta` (client, industry, year, role), `ol.cs-glance` (four cards from `glance`, linking to the sections), the `.prose.cs-prose` body, `.cs-ask` (mailto for the full case study), `.next-post` (next case study by `order`, wrapping round) and `.article-foot`. Link preview: `client: title` as og:title, `short_title` in the browser tab, `summary` as description, `share_image` and `share_alt` as the image.
+**Case studies** (`_case_studies/*.md` with `_layouts/case-study.html`, `<main id="case-<slug>">`, `nav: work` automatically): `header.cs-head` (breadcrumb trail Home / Work / `short_title`, also given to search engines), `.cs-hero#outcomes`, the outcomes opener (the card's `--art` colour and pictogram, eyebrow "client · work_type", h1 title, `summary` as the governing sentence, then `dl.cs-outcomes`: at most three `outcomes`, each with its status label `.cs-o-k`), `dl.cs-meta` (client, industry, year, and a full-width `.cs-role` with `role` and the `role_detail` line), `ol.cs-glance` (five cards from `glance`: an unnumbered Outcomes card linking to `#outcomes`, then Problem, Strategy, Action and Result numbered 01 to 04), the `.prose.cs-prose` body, `.cs-ask` (a conversation offer: "Want to go deeper?" and a "Start a conversation" mailto), `.next-post` (next case study by `order`, wrapping round) and `.article-foot`. Link preview: `client: title` as og:title, `short_title` in the browser tab, `summary` as description, `share_image` and `share_alt` as the image.
 
 **Blog** (`blog.html`, `<main id="view-blog">`): `.page-head`, then generated from `_posts`: the newest non-archive post as `.post-feature` (its artwork fills `.post-art`), the other non-archive posts in `.writing.post-list`, and posts with `archive: true` under "From the archive".
 
@@ -190,21 +192,25 @@ Create `_case_studies/<slug>.md` and turn its Work card's link into the orange b
 
 ```markdown
 ---
-title: "The outcome, as a headline"
+title: "The outcome, as a headline"  # about 60 characters at most, so it fits in three lines on a phone
 short_title: "Short title for the browser tab and the breadcrumb trail"
 client: "Client name, as on the Work card"
+work_type: "The kind of work, such as Service design discovery"  # shown in the eyebrow
 industry: "Industry, as on the Work card"
 year: 2026
 last_modified_at: 2026-12-20         # the day it goes live; update it when the case study changes (dates its sitemap entry, which would otherwise change on every build)
 role: "What Gianluca did, without overclaiming"
-summary: "One or two sentences for the hero and link previews."
+role_detail: "Team of ... Worked with ... Decisions I owned: ..."  # the grey line under My role
+summary: "The governing sentence: what changed for the client and why it mattered. Under about 160 characters (it is also the link preview text)."
 order: 6                          # position in the next-case-study chain
 art: fs                           # the card's colour: fs, health, energy, sport or saas
 pic: <client>                     # the card's pictogram in assets/img/work
-outcomes:                         # up to four figures, shown in the hero
-  - value: "400+"
+outcomes:                         # at most three, strongest first, shown in the hero
+  - status: "Delivered"           # Delivered, Decided, Sized or Target: forward-looking figures are never Delivered
+    value: "400+"
     label: "what the figure means"
-glance:                           # one line each, shown as the four cards
+glance:                           # one line each, shown as the five cards
+  outcomes: "..."
   problem: "..."
   strategy: "..."
   action: "..."
@@ -222,9 +228,13 @@ Problem
 ## A short headline
 
 Text, then diagrams. Repeat for Strategy (#strategy), Action (#action) and Result (#result).
+
+**Status: live, in delivery, handed over or designed only.**
+
+The Result's evidence, then **What happened next:** at the end.
 ```
 
-How they are written (Gianluca's brief): outcome first, then problem, strategy, action and result (the Minto pyramid). Clear, simple language, short paragraphs, no filler. Every section shows the idea as a diagram or a screenshot so it can be understood without reading. The story must match his career as told on the homepage and Work page, use only figures from the source material, and never overclaim authorship (the EXD model rule above applies).
+How they are written (Gianluca's brief): outcome first, then problem, strategy, action and result (the Minto pyramid). Inside every section too: the heading states the point and the first sentence gives the answer. The Result never repeats the opener word for word: it carries the evidence, the status and what happened next. Anything proposed but not built is labelled so ("Proposed next step, not yet built"). Clear, simple language, short paragraphs, no filler. Every section shows the idea as a diagram or a screenshot so it can be understood without reading. The story must match his career as told on the homepage and Work page, use only figures from the source material, and never overclaim authorship (the EXD model rule above applies).
 
 - Diagrams are HTML blocks inside the Markdown, built from the case study components (below), copied from an existing case study, with a blank line before and after.
 - Screenshots go in `assets/img/case-studies/<slug>/` as webp, in `<figure class="cs-fig cs-wide"><img class="cs-shot" ... loading="lazy">` with a `figcaption`. The repo is public, so a screenshot is public as soon as the branch is pushed: never use a document marked confidential, people's names or photos, client logos (paint them out) or unreleased product names, and flag every screenshot for Gianluca's approval.
@@ -259,16 +269,18 @@ Images: photos live in `assets/img/` and are linked with absolute paths (`/asset
 ### Reusable components (use these, do not invent new ones)
 
 - Buttons: `.btn-pill` (violet primary), `.btn-ghost` (glass secondary).
-- Case study links (Gianluca's rule, December 2026): "Read the case study", for a case study that is published, is always the orange button (`.work-cta-read`: `--amber` with ink text, `--amber-deep` on hover; never orange text on white, which is too faint to read). "Request the case study", for one that is not, stays the violet text link (`.work-cta`). When a card's case study is published, switch its link from one to the other.
+- Case study links (Gianluca's rule, December 2026): "Read the case study", for a case study that is published, is always the orange button (`.work-cta-read`: `--amber` with ink text, `--amber-deep` on hover; never orange text on white, which is too faint to read). Work without a published case study offers a conversation as the violet text link (`.work-cta`): "Happy to talk it through", or "Delivered under NDA. Happy to talk through the approach and outcomes in conversation" for work under NDA (December 2026: never "Request the case study", which implied sharing client material). When a card's case study is published, switch its link to the orange button and move the card to "Full case studies".
 - Glass material: `.glass` (and `.on-dark`), with `.lens` for the sliding highlight in `.seg` and nav.
 - Section scaffold: `section.bordered > .wrap > .section-head (h2 + .count) + .section-intro`.
 - Segmented filter: `.seg.glass` with buttons `aria-pressed`, plus a `.filter-status` line. It scrolls sideways on phones, so it draws its glass on itself rather than with the `.glass` layers, which would scroll away and leave a hard edge.
 - No accent lines: cards, panels and callouts never carry a coloured top or left edge (Gianluca's decision, December 2026: "they reek of slop"). Tell them apart by tint, weight or a label instead. The left rule on a `.pull` quote is the only coloured edge left.
 - Cards: `.work-card`, `.eng` (details), `.post-feature` (with `.post-art.has-img` when the post has artwork), `.writing article` (`.has-thumb` plus `.row-thumb` when the post has artwork), `.next-post`, `.cred-group`.
+- Outcome list: `.record.record-list` (homepage "Outcomes I've driven"), the outcomes panel as rows of words rather than big-number tiles. The plain `.record` tiles still exist and the design system copies them; it does not have `.record-list` yet (follow-up change in the design system repo).
+- Work groups: `.work-group` (a `.section-head` h2, an optional `.section-intro`, then a `.work-grid`).
 - Plain cards: `.ev-outcomes` (the Spotlight's three outcomes, `h3` plus `p`) and `.roles` in posts. Both are the engagement card's look (white, hairline border, 12px corners) without the plus. `.ev-outcomes.practice-points` is the same grid as plain text columns, with no card.
 - Bracket: `.bracket` (the "Engagements led at Bound" panel) groups the engagements under the Bound role above it. It has no coloured edge (see "No accent lines").
 - Post banner: `figure.article-hero` (in `_layouts/post.html`).
-- Case study (in `_layouts/case-study.html` and the case study files): `.cs-hero` with `.cs-pic` and `dl.cs-outcomes`, `dl.cs-meta`, `ol.cs-glance`, `.cs-step` section labels (numbered automatically), `.cs-ask`. Diagrams: `.cs-fig` (add `.cs-wide` to break out of the text column), `.cs-shot` screenshot, `.cs-key` legend (`.pain`, `.move`, `.agent`, `.human`), `.cs-stages` (numbered journey stages, `--n` columns, with `.q`, `.pain`, `.move`, `.who`), `.cs-bars` (`--v` percentage), `.cs-compare` (before and after figures), `.cs-split` with `.cs-panel` (`.dark`), `.cs-ledger` (claims table, `tr.flag`, `tr.note`), `.cs-modes` (four ways of working), `.cs-board` (a panel with `.cs-board-head`; with `data-anim` and a `.cs-replay` button its `--i` children reveal in order when it scrolls into view), `.cs-model` (the EXD model grid), `.cs-flowboard` (inputs to ledger to views), `.cs-blueprint` (a service blueprint table: jobs as columns, layers as rows `tr.bp-user`, `bp-ev`, `bp-front`, `bp-back`, `bp-impact`, `bp-fix`, with `tr.bp-line` for the lines of interaction and visibility; it scrolls sideways on phones with the layer names pinned) and `.cs-embed` (a live page from `assets/embeds/` in a frame, with an "Open full screen" button; on phones a cover opens it full screen so the frame never traps scrolling). Reduced motion shows every board complete.
+- Case study (in `_layouts/case-study.html` and the case study files): `.cs-hero` with `.cs-pic` and `dl.cs-outcomes` (status label `.cs-o-k`), `dl.cs-meta` (with `.cs-role`), `ol.cs-glance`, `.cs-step` section labels (numbered automatically), `.cs-ask`. Diagrams: `.cs-fig` (add `.cs-wide` to break out of the text column), `.cs-shot` screenshot, `.cs-key` legend (`.pain`, `.move`, `.agent`, `.human`), `.cs-stages` (numbered journey stages, `--n` columns, with `.q`, `.pain`, `.move`, `.who`), `.cs-bars` (`--v` percentage), `.cs-compare` (before and after figures), `.cs-split` with `.cs-panel` (`.dark`), `.cs-ledger` (claims table, `tr.flag`, `tr.note`), `.cs-modes` (four ways of working), `.cs-board` (a panel with `.cs-board-head`; with `data-anim` and a `.cs-replay` button its `--i` children reveal in order when it scrolls into view), `.cs-model` (the EXD model grid), `.cs-flowboard` (inputs to ledger to views), `.cs-blueprint` (a service blueprint table: jobs as columns, layers as rows `tr.bp-user`, `bp-ev`, `bp-front`, `bp-back`, `bp-impact`, `bp-fix`, with `tr.bp-line` for the lines of interaction and visibility; it scrolls sideways on phones with the layer names pinned) and `.cs-embed` (a live page from `assets/embeds/` in a frame, with an "Open full screen" button; on phones a cover opens it full screen so the frame never traps scrolling). Reduced motion shows every board complete.
 - Breadcrumb trail: `nav.crumbs.back.glass` with an `ol` of links ending in the current page (`aria-current="page"`), shortened with an ellipsis if it does not fit. On posts (Home / Blog / short title) and case studies (Home / Work / short title); the design system's kit has the same component.
 - Work card art: `img.work-pic` (cropped pictogram, right side) and `p.work-meta` (industry and year as text, separated by a dot) inside `.work-art`.
 - Tags and chips: `.post-tags` (violet wash), `.tags` (grey), `.chip`, `.chip-g` (glass on art), `.soon`, `.spot-tag`.
@@ -317,5 +329,7 @@ Merged pull requests: https://github.com/gianlucacaico/gianlucacaico.github.io/p
 - Case studies pull request (December 2026), pending Gianluca's confirmation: Omnia as a newly named client on the Work page; new figures (Generation Life 22% vs 90% straight-through, NAB $12–25m sized opportunity (since removed everywhere at Gianluca's request, December 2026: never put it back), 100%, 0 days and 8+, Follow the Cash 19 → 5 jobs and 6 manual steps); the screenshots (Generation Life blueprint, the public Bound engagement board, the NAB wall photo, the Protecht wireframes with logos, a customer name and an assistant's name painted out); and the mention of a restructure on the NAB page. Client-negative figures from the source decks were left out on purpose.
 
 - Case studies revision (December 2026), pending Gianluca's confirmation: the new screenshots (Generation Life storyboard with the "laggard to innovator" pill cropped off and a slide glitch painted over; NAB journey slide with the challenges, risks and two internal programme labels left out; NAB workshop matrix photo with a volume figure blurred; Protecht principles matrix; the public evidence ledger board); the Generation Life live blueprint, where three figures in its hidden summary view (about 90% of queries, about half printed and signed, 51% needing a manual check) and the detail of how signatures are stored today were softened, and the Download JSON button removed; the Protecht blueprint, where the operational impact figures and a 3 to 5 minute login time were left out, "The 'Rebuild' Fix" became "The fix" (the strategy was renovate), and "by 30%" was dropped from the reporting volume fix. Screenshots of real slides keep any em dashes they were made with.
+
+- Service design and CX repositioning (December 2026), pending Gianluca's confirmation and not live until every [TBC] is filled: case study titles, governing sentences, three labelled outcomes each, My role lines, the Result status lines and "What happened next"; the Work page heading, lede and capability line; the two groups; homepage "What I help with" and timeline copy. Left unchanged on purpose and flagged for his call: the dollar figures on the Westpac, Bupa and Protecht cards and timeline entries, and Westpac's programme name and figures (work card, timeline, agentic design case study). "1 week to 1 day" is credited to blueprint delivery here but to interview synthesis in the January 2026 post. The Work preview image still says "CX & Experience Design Leader" until he decides the positioning words.
 
 Add anything spotted but not yet confirmed with Gianluca here.
