@@ -38,21 +38,28 @@ Problem
 
 No one owned NAB's end-to-end digital sales journey. Each team optimised its own part, so customers who arrived ready to buy fell out before they started, during the application, and after it.
 
-<div class="cs-compare">
-<div><span>Before applying</span><p>4 in 5</p><em>visits never started an application</em></div>
-<div><span>Entry pages</span><p>4x</p><em>conversion of the best against the weakest</em></div>
-<div><span>Website</span><p>A third</p><em>of the app's conversion, despite the most traffic</em></div>
-<div><span>After opening</span><p>Nearly half</p><em>of new accounts still unfunded a week later</em></div>
-</div>
-
-The demand was there. Customers did not lack interest: they lacked momentum and reassurance at the moment they had to commit. And fewer than 1 in 1,000 followed the intended path from category to product to application. They moved back and forth, and bought when their intent and confidence lined up.
+We summarised the current state as one journey per product, for savings and transaction accounts: what customers want at each stage, where it breaks down, and the customer in their own words. Both told the same story. The biggest drop came before customers committed to starting an application.
 
 <figure class="cs-fig cs-wide">
 <img class="cs-shot dark" src="/assets/img/case-studies/nab/current-state-savings.webp" width="1980" height="1114" loading="lazy" alt="The current-state savings journey in six stages, discover, explore, select, commit, apply and activate: what the customer wants at each stage, where it breaks down, customer quotes such as: I can't tell which savings account is right for me, and the finding that most customers are lost before they even start">
-<figcaption>The current-state journey for savings accounts, from the engagement: what customers want at each stage, where it breaks down, and in their own words. The biggest drop comes before customers commit to starting an application.</figcaption>
+<figcaption>The summary journey for savings accounts: the major issue is top-of-funnel guidance and decision clarity.</figcaption>
 </figure>
 
-So this was a journey and operating model problem, not a demand problem. The strategy itself was clear, across four pillars: discoverability, personalisation, conversion and data. The gap was execution.
+<figure class="cs-fig cs-wide">
+<img class="cs-shot dark" src="/assets/img/case-studies/nab/current-state-transactions.webp" width="1980" height="1114" loading="lazy" alt="The current-state transaction account journey in six stages, discover, explore, select, commit, apply and activate: what the customer wants at each stage, where it breaks down, customer quotes such as: I couldn't complete online and had to go to a branch, and the finding that the website converts at a third of the app's rate">
+<figcaption>The summary journey for transaction accounts: the issues run from the top of the funnel through the application to activation, where accounts must turn into realised value.</figcaption>
+</figure>
+
+The demand was there. Customers did not lack interest: they lacked momentum and reassurance at the moment they had to commit. They moved back and forth instead of following the intended path, and bought when their intent and confidence lined up.
+
+So this was a journey and operating model problem, not a demand problem. We traced it to four root causes in what customers experience, each with a cost to the business.
+
+<figure class="cs-fig cs-wide">
+<img class="cs-shot" src="/assets/img/case-studies/nab/root-causes.webp" width="1946" height="1096" loading="lazy" alt="We do not have a demand problem, it is a journey and operating model problem. Four customer problems: high intent, low orientation; exploration without progression; inconsistent trust and confidence signals; the application feels like a reset, not a continuation. And what each causes: lost demand at scale; local optimisation with poor end-to-end outcomes; higher cost to serve and avoidable drop-off; revenue not realised despite successful submits">
+<figcaption>The root causes from the engagement: what customers experience, and what it costs the business.</figcaption>
+</figure>
+
+The strategy itself was clear, across four pillars: discoverability, personalisation, conversion and data. The gap was execution.
 
 Then a restructure changed the leaders around digital sales mid-engagement. The job grew: keep the teams' direction steady while their sponsors changed.
 
@@ -67,6 +74,27 @@ Strategy
 ## Own the journey, not the screen
 
 We organised the strategy around what customers are trying to get done at each stage (their job to be done), not around team boundaries. Each stage got one strategic move, and every move traced back to a pillar, so investment followed the customer rather than the org chart.
+
+It started with alignment. If the teams did not align on strategy, they could not move the core objective: acquisition, conversion or retention. So we drew one line from NAB's overarching strategy down to the deposit journeys. Sales sets the vision. Design enables it.
+
+<figure class="cs-fig cs-wide">
+<img class="cs-shot" src="/assets/img/case-studies/nab/alignment.webp" width="1962" height="1052" loading="lazy" alt="If we don't align on strategy, we can't address our core success metric objective: acquisition, conversion or retention. A funnel of five layers: NAB's overarching strategy, customer-led growth through digital, end-to-end experiences; the banking strategy, win relationship depth, not just product acquisition; the sales strategy, define where we play and how we win customers; the design role, design the journeys that deliver that strategy at scale; and the solutions, execute growth through high-impact deposit journeys">
+<figcaption>The alignment funnel from the engagement: from NAB's overarching strategy to the journeys that deliver it.</figcaption>
+</figure>
+
+Then each root cause, and the evidence behind it, pointed to the move for its stage of the journey.
+
+<figure class="cs-fig">
+<table class="cs-ledger">
+<tr><th>Root cause</th><th>Proof point</th><th>The move it informed</th></tr>
+<tr><td>High intent, low orientation</td><td>4 in 5 visits never started an application, and the best entry pages converted about 4x the weakest</td><td><span class="t">Guide from first touch</span></td></tr>
+<tr><td>Exploration without progression</td><td>Fewer than 1 in 1,000 customers followed the intended path from category to product to application</td><td><span class="t">One decision journey</span></td></tr>
+<tr><td>Inconsistent trust and confidence signals</td><td>The website converted at a third of the app's rate, despite the most traffic</td><td><span class="t">Close the intent gap</span></td></tr>
+<tr><td>The application feels like a reset</td><td>Fewer than 1 in 5 who started an application finished it</td><td><span class="t">One adaptive application</span></td></tr>
+<tr><td>Revenue not realised after the submit</td><td>Nearly half of new accounts were unfunded a week later</td><td><span class="t">Opened to funded to active</span></td></tr>
+</table>
+<figcaption>Root causes and their proof points, with figures rounded, and the strategic move each one informed.</figcaption>
+</figure>
 
 "Once I've chosen, I want a clear, low-friction next step, so I can start without hesitation."
 {: .pull}
@@ -89,11 +117,21 @@ Every page got one job in that journey: move the customer to their next decision
 <figcaption>The page purpose framework from the engagement: route, orient, decide, act. Each page is judged on whether customers move on to the next step.</figcaption>
 </figure>
 
-And one job for the organisation itself: own the end-to-end journey, so customers feel one coherent experience wherever they enter, and sales grow as a result. We set out the operating model to do it. Eight capabilities work around one end-to-end experience, in four loops: define the journey, shape the experience, deliver with clarity, and learn and optimise.
+And one job for the organisation itself: own the end-to-end journey, so customers feel one coherent experience wherever they enter, and sales grow as a result. The capability gap was the operating model itself.
+
+<figure class="cs-fig">
+<div class="cs-split">
+<div class="cs-panel"><p class="k">Now</p><h3>Optimised in parts</h3><ul><li>Pages optimised in isolation, fragmenting journeys and stalling momentum</li><li>Confidence and trust treated as design details, not shared outcomes</li><li>Intent captured early, while customers explore, and lost before they apply</li></ul></div>
+<div class="cs-panel dark"><p class="k">Tomorrow</p><h3>One system</h3><ul><li>End-to-end journeys designed around confidence and progression</li><li>Intent carried deliberately from first visit to an active account</li><li>End-to-end visibility and learning</li></ul></div>
+</div>
+<figcaption>The capability gap from the engagement: how the work ran then, and how it needs to run.</figcaption>
+</figure>
+
+We set out the operating model to get there. Eight capabilities work around one end-to-end experience, in four loops: define the journey, shape the experience, deliver with clarity, and learn and optimise.
 
 <figure class="cs-fig">
 <img class="cs-shot" src="/assets/img/case-studies/nab/operating-model.webp" width="1183" height="1034" loading="lazy" alt="The proposed operating model: eight capabilities, from customer research to platforms and enablement, arranged around customer-obsessed end-to-end experiences, in four loops: define the journey, shape the experience, deliver with clarity, learn and optimise">
-<figcaption>The proposed operating model: from pages optimised in isolation to one system, carrying the customer's intent from first visit to an active account.</figcaption>
+<figcaption>The proposed operating model from the engagement.</figcaption>
 </figure>
 
 Action
@@ -110,11 +148,13 @@ We turned the strategy into work teams could pick up, using four tools.
 <div><dt>Leadership map</dt><dd>Workshops and repeatable frameworks that kept teams aligned, and a clear line between what was in flight and what was still unsolved.</dd></div>
 </dl>
 
-We started with the teams themselves. In short lightning talks, each team set out what it had in flight, its pain points, its biggest opportunities and its constraints, tied to a stage of the journey.
+The shared picture started with stakeholder interviews, to get a clear view of each team's current strategy and where it was in its roadmap. Every interview was captured the same way: what was in flight, pain points, biggest opportunities and constraints.
+
+Side by side, they exposed shared patterns, challenges and opportunities that teams had no visibility of, because they were not talking to each other.
 
 <figure class="cs-fig cs-wide">
-<img class="cs-shot dark" src="/assets/img/case-studies/nab/stakeholder-board.webp" width="1922" height="1098" loading="lazy" alt="A stakeholder lightning talk board: a shared strategy statement, then columns of sticky notes for what's in flight, pain points, biggest opportunities and constraints">
-<figcaption>One team's lightning talk board. Pain points such as customers being asked to do too much interpretation sit next to constraints such as ownership spread across multiple teams and handoffs. Names removed.</figcaption>
+<img class="cs-shot dark" src="/assets/img/case-studies/nab/stakeholder-board.webp" width="1922" height="1098" loading="lazy" alt="A board from the stakeholder interviews: a shared strategy statement, then columns of sticky notes for what's in flight, pain points, biggest opportunities and constraints">
+<figcaption>One team's board from the stakeholder interviews. Pain points such as customers being asked to do too much interpretation sit next to constraints such as ownership spread across multiple teams and handoffs. Names removed.</figcaption>
 </figure>
 
 Then every team worked on one canvas, under one question: how might we create shared alignment for the end-to-end journey, so teams can prioritise, deliver and improve as one? It moved from what is true today, to what is already in flight, to what is still unsolved, to where to play next.
