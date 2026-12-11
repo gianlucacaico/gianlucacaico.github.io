@@ -198,8 +198,8 @@ The last canvas put the whole journey in front of every team, under one question
 Then I presented the final map to the director of digital sales. He said he wished he had seen it sooner, and that it gave the team a clearer sense of direction.
 
 <figure class="cs-fig cs-wide">
-<img class="cs-shot dark" src="/assets/img/case-studies/nab/blueprint-wall.webp" width="1800" height="943" loading="lazy" alt="The target-state opportunity map printed and hung on a wall: six journey stages, customer moments, the leak at each stage and the epics beneath">
-<figcaption>The final map: every stage of the journey, the leak at each stage and the epics beneath, on the wall where teams could stand in front of it. Every journey asset links back to one source file for traceability.</figcaption>
+<img class="cs-shot dark" src="/assets/img/case-studies/nab/blueprint-wall.webp" width="2302" height="792" loading="lazy" alt="The target-state opportunity map printed and stuck on a window: six journey stages, customer moments, the leak at each stage and the epics beneath">
+<figcaption>The final map: every stage of the journey, the leak at each stage and the epics beneath, on the window where teams could stand in front of it. Every journey asset links back to one source file for traceability.</figcaption>
 </figure>
 
 "We're winning the battles, but no one owns the journey." Owning it end to end means every win adds up instead of getting lost.

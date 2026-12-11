@@ -337,6 +337,8 @@ Merged pull requests: https://github.com/gianlucacaico/gianlucacaico.github.io/p
 
 - Generation Life workshop photos (December 2026), pending Gianluca's confirmation: two photos from the workshop wall added to the Action section (`workshop-pre-application.webp`, `workshop-whiteboard.webp`), cropped, the whiteboard straightened and both evened out for glare and shadow. Drafted as the current-state workshop (to confirm). The "apply for code, register, 2 to 3 days" note on the pre-application wall is blurred as a client-negative figure until he clears it. The two post-application notes ("Manual data entry" and "Chasing down incorrect or missing info") were left out: too small in the photo to read.
 
+- NAB final map photo (December 2026), pending Gianluca's confirmation: `blueprint-wall.webp` (the map stuck on a window) straightened to a flat view (its proportions set so the round dots on the map come out round), cropped to the printed map so the window, curtain and glass reflections are gone, and its lighting evened out. The bullet text in its "Journeys to target" panel is blurred, because it showed exact figures (visit shares and completion rates) and an em dash; the panel's headings stay. The caption and alt text now say "window", his word, instead of "wall".
+
 - Pictogram motion (December 2026): the design system's Imagery page and its kit do not describe the drift and accent pulse yet (follow-up change in the design system repo).
 
 Add anything spotted but not yet confirmed with Gianluca here.
