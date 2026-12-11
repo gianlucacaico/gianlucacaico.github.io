@@ -4,6 +4,7 @@ short_title: "Protecht"
 client: "Protecht"
 industry: "SaaS"
 year: 2026
+last_modified_at: 2026-12-11
 role: "Engagement lead, CX stream"
 summary: "Discovery for a risk platform's mobile app: measured where the experience broke, tied it to revenue, and set a renovate-not-rebuild plan with CX as a funded capability."
 order: 3

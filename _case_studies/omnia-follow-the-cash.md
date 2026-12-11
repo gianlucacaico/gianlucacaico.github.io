@@ -4,6 +4,7 @@ short_title: "Follow the Cash"
 client: "Omnia"
 industry: "Professional services"
 year: 2026
+last_modified_at: 2026-12-11
 role: "Operating model and service design lead"
 summary: "Three brands sold as one business but ran three ways. We traced every client dollar from resourcing to forecast, fixed the rules at the root, and let the tools already paid for carry the data."
 order: 4

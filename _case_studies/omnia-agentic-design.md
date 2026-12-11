@@ -4,6 +4,7 @@ short_title: "Agentic design"
 client: "Omnia"
 industry: "Professional services"
 year: 2026
+last_modified_at: 2026-12-11
 role: "Helped sharpen the agentic roles, and led them on live engagements"
 summary: "Agents do the lifting; people make the call. How Bound's experience design model gained a clear agentic lane, and what it changed on live engagements."
 order: 5
