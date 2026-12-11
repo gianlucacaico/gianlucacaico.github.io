@@ -27,7 +27,7 @@ glance:
   problem: "No one owned the end-to-end digital sales journey, and a restructure changed the leaders mid-engagement."
   strategy: "Organise every decision around what the customer is trying to get done, end to end, and the four pillars."
   action: "One shared picture of the journey, an opportunity map, and ready-to-build epics for every stage."
-  result: "Ongoing. Teams shared their goals openly for the first time, and kept one plan through the restructure."
+  result: "Handed over. Teams shared their goals openly for the first time, and kept one plan through the restructure."
 share_image: /assets/img/share/case-nab.jpg
 share_alt: "NAB case study: a digital sales roadmap that held through a restructure"
 ---
@@ -38,20 +38,21 @@ Problem
 
 No one owned NAB's end-to-end digital sales journey. Each team optimised its own part, so customers who arrived ready to buy fell out before they started, during the application, and after it.
 
-The demand was there. Customers did not lack interest: they lacked momentum and reassurance at the moment they had to commit. And they rarely followed the intended path from category to product to application. They moved back and forth, and bought when their intent and confidence lined up.
+<div class="cs-compare">
+<div><span>Before applying</span><p>4 in 5</p><em>visits never started an application</em></div>
+<div><span>Entry pages</span><p>4x</p><em>conversion of the best against the weakest</em></div>
+<div><span>Website</span><p>A third</p><em>of the app's conversion, despite the most traffic</em></div>
+<div><span>After opening</span><p>Nearly half</p><em>of new accounts still unfunded a week later</em></div>
+</div>
 
-So this was a journey and operating model problem, not a demand problem. The strategy itself was clear, across four pillars: discoverability, personalisation, conversion and data. The gap was execution.
+The demand was there. Customers did not lack interest: they lacked momentum and reassurance at the moment they had to commit. And fewer than 1 in 1,000 followed the intended path from category to product to application. They moved back and forth, and bought when their intent and confidence lined up.
 
 <figure class="cs-fig cs-wide">
-<ol class="cs-stages" style="--n:5">
-<li><b>Discover</b><em class="pain">Fragmented entry points, mixed intent</em></li>
-<li><b>Explore and select</b><em class="pain">Compare and shortlist run as fragments, not one decision</em></li>
-<li><b>Commit</b><em class="pain">The biggest drop comes before the application starts</em></li>
-<li><b>Apply and activate</b><em class="pain">The application drives the most abandonment</em></li>
-<li><b>Switch and fund</b><em class="pain">Opened is not funded</em></li>
-</ol>
-<ul class="cs-key"><li class="pain">Where value leaked</li></ul>
+<img class="cs-shot dark" src="/assets/img/case-studies/nab/current-state-savings.webp" width="1980" height="1114" loading="lazy" alt="The current-state savings journey in six stages, discover, explore, select, commit, apply and activate: what the customer wants at each stage, where it breaks down, customer quotes such as: I can't tell which savings account is right for me, and the finding that most customers are lost before they even start">
+<figcaption>The current-state journey for savings accounts, from the engagement: what customers want at each stage, where it breaks down, and in their own words. The biggest drop comes before customers commit to starting an application.</figcaption>
 </figure>
+
+So this was a journey and operating model problem, not a demand problem. The strategy itself was clear, across four pillars: discoverability, personalisation, conversion and data. The gap was execution.
 
 Then a restructure changed the leaders around digital sales mid-engagement. The job grew: keep the teams' direction steady while their sponsors changed.
 
@@ -109,6 +110,20 @@ We turned the strategy into work teams could pick up, using four tools.
 <div><dt>Leadership map</dt><dd>Workshops and repeatable frameworks that kept teams aligned, and a clear line between what was in flight and what was still unsolved.</dd></div>
 </dl>
 
+We started with the teams themselves. In short lightning talks, each team set out what it had in flight, its pain points, its biggest opportunities and its constraints, tied to a stage of the journey.
+
+<figure class="cs-fig cs-wide">
+<img class="cs-shot dark" src="/assets/img/case-studies/nab/stakeholder-board.webp" width="1922" height="1098" loading="lazy" alt="A stakeholder lightning talk board: a shared strategy statement, then columns of sticky notes for what's in flight, pain points, biggest opportunities and constraints">
+<figcaption>One team's lightning talk board. Pain points such as customers being asked to do too much interpretation sit next to constraints such as ownership spread across multiple teams and handoffs. Names removed.</figcaption>
+</figure>
+
+Then every team worked on one canvas, under one question: how might we create shared alignment for the end-to-end journey, so teams can prioritise, deliver and improve as one? It moved from what is true today, to what is already in flight, to what is still unsolved, to where to play next.
+
+<figure class="cs-fig cs-wide">
+<img class="cs-shot dark" src="/assets/img/case-studies/nab/cross-team-canvas.webp" width="1904" height="1038" loading="lazy" alt="The cross-team canvas for deposits: from the current experience to the future one, six journey stages, the shared how might we question, four panels for what's true today, what's in flight, what's not solved and where to play, the job to be done and the key constraint">
+<figcaption>The cross-team canvas. Its job to be done: align teams around one end-to-end journey, so customers experience a coherent path, not fragmented ownership. Names removed.</figcaption>
+</figure>
+
 <figure class="cs-fig">
 <img class="cs-shot" src="/assets/img/case-studies/nab/opportunity-matrix.webp" width="988" height="570" loading="lazy" alt="Workshop sticky notes placed on a matrix of value against severity, under the heading: prioritised new opportunity areas, based on what's still not covered">
 <figcaption>Prioritising in the room: new opportunity areas placed by value and by how severe the problem is today.</figcaption>
@@ -130,7 +145,7 @@ Result
 
 ## One plan the teams shared, and kept using when leaders changed
 
-**Status: ongoing. I am still leading the work, and the epics are in NAB's FY27 delivery backlogs.**
+**Status: handed over. The epics are in NAB's FY27 delivery backlogs.**
 
 Digital sales moved from disconnected projects to one connected experience. All four strategic pillars are now tied to a real journey opportunity.
 
