@@ -135,7 +135,7 @@ Result
 
 **Status: [TBC: what is live and what is designed].**
 
-The money has one flow to follow, with a clear owner and tool at each step, and two handoffs that have to be clean: a win that arrives complete, and hours that arrive approved. Get those right and the rest follows.
+The money has one flow to follow, with a clear owner and tool at each step. Two handoffs have to be clean: a win that arrives complete, and hours that arrive approved. Get those right and the rest follows.
 
 <figure class="cs-fig">
 <table class="cs-ledger">
@@ -150,4 +150,4 @@ The money has one flow to follow, with a clear owner and tool at each step, and 
 <figcaption>What is live, what is designed, and what is still to come.</figcaption>
 </figure>
 
-**What happened next:** the tactical stream proves what works, and the same flow, labels and rules become the standard for one stack across all three brands. [TBC: confirm and update.]
+**What happened next:** the tactical stream proves what works. The same flow, labels and rules become the standard for one stack across all three brands. [TBC: confirm and update.]

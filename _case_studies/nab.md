@@ -101,7 +101,7 @@ We turned the strategy into work teams could pick up, using four tools.
 
 Journey milestones were also mapped to the regulatory risks they reduce, so CX improvements and compliance pointed the same way.
 
-AI agents did most of the mapping and synthesis, cutting weeks of work to days, so the team spent that time in the room with stakeholders.
+AI agents did most of the mapping and synthesis, cutting weeks of work to days. The team spent that time in the room with stakeholders.
 
 Result
 {: .cs-step #result}

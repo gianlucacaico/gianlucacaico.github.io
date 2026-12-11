@@ -86,7 +86,7 @@ Action
 
 AI agents sorted the evidence; people decided what it meant and signed off every sprint.
 
-Four sprints ran from kickoff to target state. Before each task started, we set who would do it: a person (human), a rule (automation), a person with an AI assistant (augmentation) or an AI agent within set limits (agency).
+Four sprints ran from kickoff to target state. Before each task started, we set who would do it. There were four options: a person (human), a rule (automation), a person with an AI assistant (augmentation) or an AI agent within set limits (agency).
 
 <figure class="cs-fig cs-wide">
 <ol class="cs-stages" style="--n:4">
