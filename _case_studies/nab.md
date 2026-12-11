@@ -157,18 +157,6 @@ Side by side, they exposed shared patterns, challenges and opportunities that te
 <figcaption>One team's board from the stakeholder interviews. Pain points such as customers being asked to do too much interpretation sit next to constraints such as ownership spread across multiple teams and handoffs. Names removed.</figcaption>
 </figure>
 
-Then every team worked on one canvas, under one question: how might we create shared alignment for the end-to-end journey, so teams can prioritise, deliver and improve as one? It moved from what is true today, to what is already in flight, to what is still unsolved, to where to play next.
-
-<figure class="cs-fig cs-wide">
-<img class="cs-shot dark" src="/assets/img/case-studies/nab/cross-team-canvas.webp" width="1904" height="1038" loading="lazy" alt="The cross-team canvas for deposits: from the current experience to the future one, six journey stages, the shared how might we question, four panels for what's true today, what's in flight, what's not solved and where to play, the job to be done and the key constraint">
-<figcaption>The cross-team canvas. Its job to be done: align teams around one end-to-end journey, so customers experience a coherent path, not fragmented ownership. Names removed.</figcaption>
-</figure>
-
-<figure class="cs-fig">
-<img class="cs-shot" src="/assets/img/case-studies/nab/opportunity-matrix.webp" width="988" height="570" loading="lazy" alt="Workshop sticky notes placed on a matrix of value against severity, under the heading: prioritised new opportunity areas, based on what's still not covered">
-<figcaption>Prioritising in the room: new opportunity areas placed by value and by how severe the problem is today.</figcaption>
-</figure>
-
 Every stage of the journey came with epics ready for teams to start building. Each one started where a fragmented experience was missing what the customer intended, and set out four things: the experience the customer should have, what enables it, a definition of done, and the metric that proves it.
 
 <figure class="cs-fig cs-wide">
@@ -190,6 +178,22 @@ Result
 Digital sales moved from disconnected projects to one connected experience. All four strategic pillars are now tied to a real journey opportunity.
 
 The biggest shift came in the final week of the three-month engagement. I facilitated a session for the teams working toward the same objective, on the same platforms, but measured on separate success metrics. It was the first time they shared their goals openly with each other.
+
+The session followed the summary journeys, starting where they showed the biggest drop: before customers start an application. Discover, explore and select each had a canvas, with that stage's job to be done and key constraint, and the same four questions: what is true today, what is already in flight, what is still unsolved, and where to play next.
+
+<figure class="cs-fig cs-wide">
+<img class="cs-shot" src="/assets/img/case-studies/nab/workshop-canvases.webp" width="2084" height="1628" loading="lazy" alt="Four printed workshop canvases covered in sticky notes: discover, explore and select, each with its own how might we question, job to be done and key constraint, then one canvas for the whole journey">
+<figcaption>The session's four canvases, in the order of the summary journeys. Notes blurred, apart from the alignment notes on the last canvas and the close-up below.</figcaption>
+</figure>
+
+Every stage showed the same pattern. Several teams were already working on it, through different levers, without one plan. On explore, they were all trying to build the same thing: enough confidence for customers to move forward.
+
+<figure class="cs-fig">
+<img class="cs-shot" src="/assets/img/case-studies/nab/opportunity-matrix.webp" width="988" height="570" loading="lazy" alt="Workshop sticky notes placed on a matrix of value against severity, under the heading: prioritised new opportunity areas, based on what's still not covered">
+<figcaption>Up close on the explore canvas: new opportunity areas placed by value and by how severe the problem is today.</figcaption>
+</figure>
+
+The last canvas put the whole journey in front of every team, under one question: how might we create shared alignment for the end-to-end journey, so teams can prioritise, deliver and improve as one? Their notes asked for the same KPI across teams (a funded account), planning and visibility together, an end-to-end data proof of concept and a regular cadence to meet.
 
 Then I presented the final map to the director of digital sales. He said he wished he had seen it sooner, and that it gave the team a clearer sense of direction.
 
