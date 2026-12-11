@@ -127,9 +127,12 @@ Result
 
 **Status: in use on live engagements, with a person deciding at every stage.**
 
+The week-to-a-day saving is not limited to blueprints. Once the reusable set-up is in place (AI instructions, automated checks, workflows and templates), synthesising 20 customer interviews drops from a week to a day too.
+
 The same approach sped up other engagements too.
 
 <div class="cs-compare">
+<div><span>Interviews</span><p><s>1 week</s><i>→</i>1 day</p><em>Synthesis of 20 customer interviews</em></div>
 <div><span>Synthesis</span><p><s>Weeks</s><i>→</i>Days</p><em>NAB journey mapping and synthesis</em></div>
 <div><span>Evidence</span><p>400+</p><em>Generation Life, sourced findings in four weeks</em></div>
 </div>
