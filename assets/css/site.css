@@ -508,6 +508,11 @@
   .work-cta.work-cta-read{align-self:flex-start; display:inline-flex; align-items:center; padding:9px 18px; border-radius:999px; background:var(--amber); color:var(--ink); transition:background .18s ease, transform .18s ease;}
   .work-cta.work-cta-read:hover, .work-cta.work-cta-read:focus-visible{background:var(--amber-deep); text-decoration:none; transform:translateY(-1px);}
   .work-body .tags:has(+ .work-cta-read){margin-bottom:18px;}
+  /* Two groups: full case studies first, then work talked through in conversation. The filter hides a group it leaves empty. */
+  .work-group + .work-group{margin-top:56px;}
+  .work-group .section-head{margin-bottom:20px;}
+  .work-group .section-intro{margin:-8px 0 24px;}
+  .page-head .lede + .lede{margin-top:16px;}
   .work-note{margin:32px 0 0; font-size:0.88rem; color:var(--muted);}
   .work-note a{color:var(--violet-deep); font-weight:600;}
 

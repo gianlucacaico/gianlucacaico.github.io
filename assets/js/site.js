@@ -112,6 +112,7 @@
   (function(){
     var btns = document.querySelectorAll('.work-filter button');
     var cards = document.querySelectorAll('.work-card');
+    var groups = document.querySelectorAll('.work-group');
     var status = document.querySelector('.work-status');
     var labels = {fs:'financial services', health:'health', energy:'energy', sport:'sport', saas:'SaaS', services:'professional services'};
     btns.forEach(function(b){
@@ -119,6 +120,7 @@
         var f = b.getAttribute('data-filter'), shown = 0;
         btns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
         cards.forEach(function(c){ var m = f === 'all' || c.getAttribute('data-industry') === f; c.hidden = !m; if (m) shown++; });
+        groups.forEach(function(g){ g.hidden = !g.querySelector('.work-card:not([hidden])'); }); /* a group with no card left hides, heading and all */
         status.textContent = f === 'all' ? 'Showing all ' + cards.length + ' projects' : 'Showing ' + shown + ' of ' + cards.length + ' projects in ' + labels[f];
       });
     });
@@ -219,7 +221,7 @@
       root.setAttribute('data-phase', p);
       gate.setAttribute('data-state', p);
       var s = S[i];
-      if (p === 'agent'){ swap(agentSwap, 'Agent: ' + s.agent); swap(gateSwap, 'Human gate: ' + s.gate); }
+      if (p === 'agent'){ swap(agentSwap, 'Agent: ' + s.agent); swap(gateSwap, 'A person decides: ' + s.gate); }
       if (p === 'wait'){ swap(agentSwap, 'Agent: ' + s.agent + ', ready for review'); swap(gateSwap, 'Awaiting sign-off: ' + s.gate); }
       if (p === 'ok'){
         swap(gateSwap, 'Approved: ' + s.gate);
