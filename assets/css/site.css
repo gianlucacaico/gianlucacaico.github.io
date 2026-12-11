@@ -108,6 +108,17 @@
   .record dl{margin:0; padding:30px 26px; background:var(--panel);}
   .record dt{font-size:1.7rem; font-weight:800; color:var(--violet); letter-spacing:-0.02em; line-height:1.2;}
   .record dd{margin:10px 0 0; font-size:0.92rem; color:var(--muted); line-height:1.5;}
+  /* Outcomes as a list, for outcomes told in words rather than big numbers: an arrow, the result in bold, then how in grey. Side by side from 900px, stacked below. */
+  .record.record-list{grid-template-columns:1fr;}
+  .record.record-list dl{display:grid; grid-template-columns:22px minmax(0, 1fr); column-gap:12px; padding:18px 24px;}
+  .record.record-list dl::before{content:"\2192"; content:"\2192" / ""; grid-row:1 / span 2; font-size:1.05rem; font-weight:800; line-height:1.45; color:var(--violet);}
+  .record.record-list dt{font-size:1.02rem; font-weight:700; letter-spacing:-0.01em; line-height:1.45; color:var(--ink);}
+  .record.record-list dd{margin:2px 0 0;}
+  @media (min-width:900px){
+    .record.record-list dl{grid-template-columns:22px minmax(0, 1.05fr) minmax(0, 1fr); column-gap:20px; align-items:baseline;}
+    .record.record-list dl::before{grid-row:auto;}
+    .record.record-list dd{margin:0;}
+  }
 
   /* ---------- EXD model (triple diamond) ---------- */
   .model{display:flex; align-items:center; justify-content:center; margin-top:8px;}
