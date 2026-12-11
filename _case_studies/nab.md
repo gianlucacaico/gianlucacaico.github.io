@@ -26,8 +26,8 @@ glance:
   outcomes: "A roadmap in FY27 planning, one plan new leaders kept, and 8+ templates squads use on their own."
   problem: "No one owned the end-to-end digital sales journey, and a restructure changed the leaders mid-engagement."
   strategy: "Organise every decision around what the customer is trying to get done, end to end, and the four pillars."
-  action: "One shared picture of the journey, an opportunity map, and a path from each opportunity to the backlog."
-  result: "Ongoing, with the epics in FY27 delivery backlogs. Every pillar tied to a journey opportunity, and one source of truth through the change."
+  action: "One shared picture of the journey, an opportunity map, and ready-to-build epics for every stage."
+  result: "Ongoing. Teams shared their goals openly for the first time, and kept one plan through the restructure."
 share_image: /assets/img/share/case-nab.jpg
 share_alt: "NAB case study: a digital sales roadmap that held through a restructure"
 ---
@@ -38,7 +38,9 @@ Problem
 
 No one owned NAB's end-to-end digital sales journey. Each team optimised its own part, so customers who arrived ready to buy fell out before they started, during the application, and after it.
 
-The strategy itself was clear, across four pillars: discoverability, personalisation, conversion and data. The gap was execution.
+The demand was there. Customers did not lack interest: they lacked momentum and reassurance at the moment they had to commit. And they rarely followed the intended path from category to product to application. They moved back and forth, and bought when their intent and confidence lined up.
+
+So this was a journey and operating model problem, not a demand problem. The strategy itself was clear, across four pillars: discoverability, personalisation, conversion and data. The gap was execution.
 
 <figure class="cs-fig cs-wide">
 <ol class="cs-stages" style="--n:5">
@@ -73,7 +75,25 @@ We organised the strategy around what customers are trying to get done at each s
 <figcaption>The consumer sales journey from the engagement: each stage's job to be done, and the highest-leverage move for it.</figcaption>
 </figure>
 
-And one job for the organisation itself: own the end-to-end journey, so customers feel one coherent experience wherever they enter, and sales grow as a result.
+Every page got one job in that journey: move the customer to their next decision. No page exists just to display content.
+
+<figure class="cs-fig cs-wide">
+<ol class="cs-stages" style="--n:4">
+<li><b>Homepage</b><em class="move">Route intent</em><span class="q">Help customers find the right starting point, fast.</span></li>
+<li><b>Super category page</b><em class="move">Orient the choice</em><span class="q">Help customers pick the right category: save, spend or borrow.</span></li>
+<li><b>Category page</b><em class="move">Shape the decision</em><span class="q">Narrow the options and guide customers to the right type of product.</span></li>
+<li><b>Product page</b><em class="move">Confirm the decision</em><span class="q">Give customers enough confidence to apply.</span></li>
+</ol>
+<ul class="cs-key"><li class="move">The page's one job</li></ul>
+<figcaption>The page purpose framework from the engagement: route, orient, decide, act. Each page is judged on whether customers move on to the next step.</figcaption>
+</figure>
+
+And one job for the organisation itself: own the end-to-end journey, so customers feel one coherent experience wherever they enter, and sales grow as a result. We set out the operating model to do it. Eight capabilities work around one end-to-end experience, in four loops: define the journey, shape the experience, deliver with clarity, and learn and optimise.
+
+<figure class="cs-fig">
+<img class="cs-shot" src="/assets/img/case-studies/nab/operating-model.webp" width="1183" height="1034" loading="lazy" alt="The proposed operating model: eight capabilities, from customer research to platforms and enablement, arranged around customer-obsessed end-to-end experiences, in four loops: define the journey, shape the experience, deliver with clarity, learn and optimise">
+<figcaption>The proposed operating model: from pages optimised in isolation to one system, carrying the customer's intent from first visit to an active account.</figcaption>
+</figure>
 
 Action
 {: .cs-step #action}
@@ -85,7 +105,7 @@ We turned the strategy into work teams could pick up, using four tools.
 <dl class="defs">
 <div><dt>One shared picture</dt><dd>Journeys, research data and stakeholder feedback brought together into one story, with failures mapped to six opportunity areas.</dd></div>
 <div><dt>Opportunity map</dt><dd>Every stage of the lifecycle, structured by the customer's job to be done.</dd></div>
-<div><dt>From opportunity to backlog</dt><dd>Each opportunity turned into backlog items (epics), sequenced by commercial and CX value, how severe the friction is, and journey impact.</dd></div>
+<div><dt>From opportunity to backlog</dt><dd>Each opportunity turned into ready-to-build backlog items (epics), sequenced by commercial and CX value, how severe the friction is, and journey impact.</dd></div>
 <div><dt>Leadership map</dt><dd>Workshops and repeatable frameworks that kept teams aligned, and a clear line between what was in flight and what was still unsolved.</dd></div>
 </dl>
 
@@ -94,9 +114,11 @@ We turned the strategy into work teams could pick up, using four tools.
 <figcaption>Prioritising in the room: new opportunity areas placed by value and by how severe the problem is today.</figcaption>
 </figure>
 
+Every stage of the journey came with epics ready for teams to start building. Each one started where a fragmented experience was missing what the customer intended, and set out four things: the experience the customer should have, what enables it, a definition of done, and the metric that proves it.
+
 <figure class="cs-fig cs-wide">
-<img class="cs-shot dark" src="/assets/img/case-studies/nab/blueprint-wall.webp" width="1800" height="943" loading="lazy" alt="The target-state opportunity map printed and hung on a wall: six journey stages, customer moments, the leak at each stage and the epics beneath">
-<figcaption>The target-state opportunity map, on the wall where teams could stand in front of it. Every journey asset also links back to one source file for traceability.</figcaption>
+<img class="cs-shot" src="/assets/img/case-studies/nab/epics.webp" width="1566" height="504" loading="lazy" alt="Three epic cards under the outcome: customers land in the right place based on intent. Detect and route customer intent at entry, clarify the customer's goal at entry, and reduce cognitive load at entry, each with its experience, what enables it, definition of done and metric">
+<figcaption>Epics for the start of the journey, under one customer outcome: customers land in the right place based on intent. Every stage has its own set.</figcaption>
 </figure>
 
 Journey milestones were also mapped to the regulatory risks they reduce, so CX improvements and compliance pointed the same way.
@@ -106,11 +128,20 @@ AI agents did most of the mapping and synthesis, cutting weeks of work to days. 
 Result
 {: .cs-step #result}
 
-## One plan teams kept using when leaders changed
+## One plan the teams shared, and kept using when leaders changed
 
 **Status: ongoing. I am still leading the work, and the epics are in NAB's FY27 delivery backlogs.**
 
 Digital sales moved from disconnected projects to one connected experience. All four strategic pillars are now tied to a real journey opportunity.
+
+The biggest shift came in the final week of the three-month engagement. I facilitated a session for the teams working toward the same objective, on the same platforms, but measured on separate success metrics. It was the first time they shared their goals openly with each other.
+
+Then I presented the final map to the director of digital sales. He said he wished he had seen it sooner, and that it gave the team a clearer sense of direction.
+
+<figure class="cs-fig cs-wide">
+<img class="cs-shot dark" src="/assets/img/case-studies/nab/blueprint-wall.webp" width="1800" height="943" loading="lazy" alt="The target-state opportunity map printed and hung on a wall: six journey stages, customer moments, the leak at each stage and the epics beneath">
+<figcaption>The final map: every stage of the journey, the leak at each stage and the epics beneath, on the wall where teams could stand in front of it. Every journey asset links back to one source file for traceability.</figcaption>
+</figure>
 
 "We're winning the battles, but no one owns the journey." Owning it end to end means every win adds up instead of getting lost.
 {: .pull}
