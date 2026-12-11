@@ -11,6 +11,12 @@ timezone: Australia/Melbourne
 # Default link preview, used by any page that does not set its own.
 description: "Melbourne CX and experience design leader, taking strategy through to delivery for Australia’s banks, insurers, energy providers and sporting codes."
 
+# Case studies live in _case_studies (one file each) and are served at /work/<slug>.
+collections:
+  case_studies:
+    output: true
+    permalink: /work/:name
+
 # Blog posts live in _posts and are served at /blog/<slug>.
 defaults:
   - scope:
@@ -20,6 +26,12 @@ defaults:
       layout: post
       nav: blog
       permalink: /blog/:title
+  - scope:
+      path: ""
+      type: case_studies
+    values:
+      layout: case-study
+      nav: work
 
 plugins:
   - jekyll-sitemap

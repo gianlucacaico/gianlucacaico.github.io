@@ -1,0 +1,74 @@
+---
+layout: default
+---
+{%- comment -%}
+  One case study, read top to bottom as a pyramid: the outcome first (headline and
+  outcome figures in the coloured hero), then the four-step key line (Problem, Strategy,
+  Action, Result), then the body in that order. Everything comes from the case study's
+  file in _case_studies: title (the outcome headline), short_title, client, industry,
+  year, role, summary, art (the Work card colour: fs, health, energy, sport or saas),
+  pic (its pictogram in assets/img/work), outcomes, glance, order, share_image,
+  share_alt and optionally extra_link. The breadcrumb trail (Home / Work / short_title)
+  also goes to search engines as breadcrumb data.
+{%- endcomment -%}
+{%- assign studies = site.case_studies | sort: "order" %}
+{%- assign idx = 0 %}
+{%- for s in studies %}{% if s.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{%- assign nidx = idx | plus: 1 %}
+{%- if nidx >= studies.size %}{% assign nidx = 0 %}{% endif %}
+{%- assign nx = studies[nidx] %}
+<main id="case-{{ page.slug }}" data-view="case" data-title="{{ page.short_title }} case study | Gianluca Caico">
+  <article class="cs">
+    <header class="cs-head">
+      <div class="wrap">
+        <nav class="crumbs back glass" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/work">Work</a></li><li aria-current="page">{{ page.short_title }}</li></ol></nav>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Work","item":"{{ site.url }}/work"},{"@type":"ListItem","position":3,"name":{{ page.short_title | jsonify }}}]}</script>
+        <div class="cs-hero" data-tone="dark" style="--art:var(--art-{{ page.art }})">
+          <img class="cs-pic" src="/assets/img/work/{{ page.pic }}.svg" width="240" height="156" alt="">
+          <p class="cs-eyebrow">Case study &middot; {{ page.client }}</p>
+          <h1>{{ page.title }}</h1>
+          <p class="cs-lede">{{ page.summary }}</p>
+          <dl class="cs-outcomes" aria-label="Outcomes">
+            {%- for o in page.outcomes %}
+            <div><dt>{{ o.value }}</dt><dd>{{ o.label }}</dd></div>
+            {%- endfor %}
+          </dl>
+        </div>
+        <dl class="cs-meta">
+          <div><dt>Client</dt><dd>{{ page.client }}</dd></div>
+          <div><dt>Industry</dt><dd>{{ page.industry }}</dd></div>
+          <div><dt>Year</dt><dd>{{ page.year }}</dd></div>
+          <div><dt>My role</dt><dd>{{ page.role }}</dd></div>
+        </dl>
+        <ol class="cs-glance" aria-label="The case study at a glance">
+          <li><a href="#problem"><span class="k">Problem</span><span>{{ page.glance.problem }}</span></a></li>
+          <li><a href="#strategy"><span class="k">Strategy</span><span>{{ page.glance.strategy }}</span></a></li>
+          <li><a href="#action"><span class="k">Action</span><span>{{ page.glance.action }}</span></a></li>
+          <li><a href="#result"><span class="k">Result</span><span>{{ page.glance.result }}</span></a></li>
+        </ol>
+      </div>
+    </header>
+    <div class="wrap">
+      <div class="prose cs-prose">
+{{ content }}
+        <div class="cs-ask">
+          <p><strong>Want the detail behind the numbers?</strong> The full case study includes client material, so I share it privately.</p>
+          <a class="btn-pill" href="mailto:gc@gianlucacaico.com?subject={{ 'Case study request: ' | append: page.client | append: ', ' | append: page.short_title | uri_escape }}">Request the full case study</a>
+        </div>
+        {%- if nx and nx.url != page.url %}
+        <a class="next-post" href="{{ nx.url }}">
+          <span class="np-k">Next case study</span>
+          <span class="np-t">{{ nx.client }}: {{ nx.title }}</span>
+          <span class="np-m">{{ nx.industry }} &middot; {{ nx.year }}</span>
+        </a>
+        {%- endif %}
+        <div class="article-foot">
+          <a class="btn-ghost" href="/work">&larr; All work</a>
+          {%- if page.extra_link %}
+          <a class="btn-ghost" href="{{ page.extra_link.url }}">{{ page.extra_link.label }}</a>
+          {%- endif %}
+        </div>
+      </div>
+    </div>
+  </article>
+</main>

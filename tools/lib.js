@@ -12,13 +12,16 @@ const SIZES = {
   desktop: { width: 1280, height: 800 },
 };
 
-// Every view of the site, so new posts are included automatically. Works on the
-// source folder (posts in _posts), a built folder (blog/*.html) or the old single page.
+// Every view of the site, so new posts and case studies are included automatically. Works on the
+// source folder (posts in _posts, case studies in _case_studies), a built folder (blog/*.html,
+// work/*.html) or the old single page.
 function allViews(dir = ROOT) {
   const posts = fs.existsSync(path.join(dir, '_posts'))
     ? fs.readdirSync(path.join(dir, '_posts')).filter((f) => /\.(md|html)$/.test(f)).sort().reverse().map((f) => f.replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/\.\w+$/, ''))
     : fs.existsSync(path.join(dir, 'blog')) ? fs.readdirSync(path.join(dir, 'blog')).filter((f) => f.endsWith('.html')).map((f) => f.slice(0, -5)) : null;
-  if (posts) return ['home', 'work', 'blog', ...posts.map((s) => 'blog/' + s)];
+  const studyDir = ['_case_studies', 'work'].map((d) => path.join(dir, d)).find((d) => fs.existsSync(d));
+  const studies = studyDir ? fs.readdirSync(studyDir).filter((f) => /\.(md|html)$/.test(f)).sort().map((f) => f.replace(/\.\w+$/, '')) : [];
+  if (posts) return ['home', 'work', ...studies.map((s) => 'work/' + s), 'blog', ...posts.map((s) => 'blog/' + s)];
   const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   return [...html.matchAll(/<main id="([^"]+)" data-view/g)].map((m) =>
     m[1] === 'view-home' ? 'home' : m[1].startsWith('view-') ? m[1].slice(5) : 'blog/' + m[1].replace(/^post-/, ''));
@@ -50,9 +53,10 @@ function toHash(t) {
   return '#/' + h;
 }
 
-// The main id a view should show, e.g. "blog/x" -> "post-x".
+// The main id a view should show, e.g. "blog/x" -> "post-x", "work/x" -> "case-x".
 function expectedMain(t) {
   const hash = toHash(t);
+  if (hash.startsWith('#/work/')) return 'case-' + hash.slice(7);
   return hash === '#/' ? 'view-home' : hash === '#/work' ? 'view-work' : hash === '#/blog' ? 'view-blog' : 'post-' + hash.slice(7);
 }
 
@@ -69,8 +73,11 @@ function serveDir(dir) {
     let p = decodeURIComponent(req.url.split('?')[0]);
     if (p.endsWith('/')) p += 'index.html';
     let file = path.join(dir, p);
-    if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
-    if (!fs.existsSync(file) && fs.existsSync(file + '.html')) file += '.html'; // /blog/x serves blog/x.html, as on GitHub Pages
+    const isFile = (f) => fs.existsSync(f) && fs.statSync(f).isFile();
+    // As on GitHub Pages: /x serves x.html, even when a folder x/ also exists (/work beside the
+    // case studies in work/), and /blog/x serves blog/x.html. Otherwise a folder serves its index.html.
+    if (!isFile(file) && isFile(file + '.html')) file += '.html';
+    else if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
     let status = 200;
     if (!file.startsWith(dir) || !fs.existsSync(file)) {
       const notFound = path.join(dir, '404.html');
@@ -112,7 +119,9 @@ async function newContext(browser, size, scale = 2) {
 async function openView(page, base, target, bust = false, mode = 'path') {
   await page.goto(viewUrl(base, target, mode, bust), { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
-  await page.evaluate(() => Promise.all([...document.images].filter((i) => !i.complete).map((i) => new Promise((r) => { i.onload = i.onerror = r; }))));
+  // Lazy images (case study screenshots) only load when scrolled to: load them now, so full-page shots are complete.
+  await page.evaluate(() => document.querySelectorAll('img[loading="lazy"]').forEach((i) => { i.loading = 'eager'; }));
+  await page.evaluate(() => Promise.all([...document.images].filter((i) => !i.complete).map((i) => new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 10000); }))));
   await page.waitForTimeout(400);
 }
 
