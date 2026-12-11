@@ -346,3 +346,18 @@
     document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && fig.classList.contains('is-full')) set(false); });
   });
 })();
+
+/* Pictograms: switch on the soft pulse drawn inside each one (the #play address), only when motion is allowed */
+(function(){
+  var pics = document.querySelectorAll('img.work-pic, img.cs-pic');
+  if (!pics.length || !window.matchMedia) return;
+  var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function set(){
+    pics.forEach(function(img){
+      var src = img.getAttribute('src').split('#')[0];
+      img.setAttribute('src', mq.matches ? src : src + '#play');
+    });
+  }
+  set();
+  if (mq.addEventListener) mq.addEventListener('change', set);
+})();

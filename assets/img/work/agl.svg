@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 156" width="240" height="156" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 156" width="240" height="156" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>/* Motion: only when the page asks for it with #play (never for anyone who has reduced motion on). The wave of the accent colour is hidden in the still drawing. */#play:target .ping{transform-box:fill-box; transform-origin:center; animation:ping 3.8s ease-out 1.1s infinite;}@keyframes ping{0%{opacity:0; transform:scale(1);} 12%{opacity:0.5;} 70%,100%{opacity:0; transform:scale(1.6);}}@media (prefers-reduced-motion: reduce){#play:target .ping{animation:none;}}</style>
 <rect x="140" y="22" width="74" height="150" rx="16" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.7)" stroke-width="2.5"/>
 <path d="M167 32 H187" stroke="rgba(255,255,255,0.5)" stroke-width="2.5"/>
-<path d="M177 48 L195 55 V67 C195 79 187 86 177 90 C167 86 159 79 159 67 V55Z" fill="#fff"/>
+<circle class="ping" cx="177" cy="69" r="18" fill="#3FD3E3" opacity="0"/><path d="M177 48 L195 55 V67 C195 79 187 86 177 90 C167 86 159 79 159 67 V55Z" fill="#fff"/>
 <path d="M169 68 l5.5 5.5 l11 -12" stroke="#3FD3E3" stroke-width="4"/>
 <g fill="#fff"><circle cx="156" cy="108" r="3"/><circle cx="164.5" cy="108" r="3"/><circle cx="173" cy="108" r="3"/><circle cx="181.5" cy="108" r="3"/></g>
 <g fill="rgba(255,255,255,0.35)"><circle cx="190" cy="108" r="3"/><circle cx="198.5" cy="108" r="3"/></g>
