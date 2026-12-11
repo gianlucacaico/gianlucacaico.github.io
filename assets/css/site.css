@@ -828,7 +828,7 @@
      the full page width), .cs-shot (screenshot), .cs-stages (journey or process columns),
      .cs-bars, .cs-compare, .cs-split, .cs-ledger, .cs-modes, .cs-board (animated). */
   .cs-head{padding:150px 0 12px;}
-  .cs-hero{position:relative; z-index:0; overflow:hidden; isolation:isolate; margin-top:24px; padding:48px 48px 36px; border-radius:24px; background:var(--art); color:#fff; box-shadow:0 24px 50px rgba(10,37,64,0.16);}
+  .cs-hero{position:relative; z-index:0; overflow:hidden; isolation:isolate; scroll-margin-top:110px; margin-top:24px; padding:48px 48px 36px; border-radius:24px; background:var(--art); color:#fff; box-shadow:0 24px 50px rgba(10,37,64,0.16);}
   .cs-pic{position:absolute; z-index:-1; top:0; right:0; height:300px; width:auto; opacity:0.9; pointer-events:none;}
   .cs-eyebrow{margin:0; font-size:0.78rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:rgba(255,255,255,0.82);}
   .cs-hero h1{margin-top:14px; max-width:580px; font-size:clamp(1.8rem, 4vw, 2.7rem); line-height:1.1; color:#fff; text-shadow:0 1px 18px rgba(0,0,0,0.18);}
@@ -837,16 +837,20 @@
   .cs-outcomes div{padding:18px 20px; background:rgba(10,37,64,0.46); -webkit-backdrop-filter:blur(14px) saturate(160%); backdrop-filter:blur(14px) saturate(160%);}
   .cs-outcomes dt{font-size:clamp(1.45rem, 3vw, 1.95rem); font-weight:800; letter-spacing:-0.02em; line-height:1.1; text-wrap:balance;}
   .cs-outcomes dd{margin:6px 0 0; font-size:0.84rem; line-height:1.4; color:rgba(255,255,255,0.84);}
+  .cs-outcomes .cs-o-k{display:block; margin:0 0 8px; font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:rgba(255,255,255,0.78);} /* status: Delivered, Decided, Sized or Target */
   .cs-meta{display:flex; flex-wrap:wrap; gap:12px 36px; margin:24px 0 0; padding:0 4px;}
   .cs-meta dt{font-size:0.72rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--faint);}
   .cs-meta dd{margin:2px 0 0; font-size:0.92rem; font-weight:600;}
-  .cs-glance{display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:12px; margin:28px 0 0; padding:0; list-style:none; counter-reset:glance;}
+  .cs-meta .cs-role{flex:1 1 100%;}
+  .cs-meta .cs-role dd span{display:block; margin-top:4px; max-width:var(--max); font-weight:400; line-height:1.5; color:var(--muted);}
+  .cs-glance{display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:12px; margin:28px 0 0; padding:0; list-style:none; counter-reset:glance;}
   .cs-glance li{position:relative;}
   .cs-glance li + li::before{content:""; position:absolute; left:-9px; top:50%; width:6px; height:6px; border-top:2px solid var(--faint); border-right:2px solid var(--faint); transform:translateY(-50%) rotate(45deg);}
   .cs-glance a{display:flex; flex-direction:column; gap:8px; height:100%; padding:18px 18px 20px; border:1px solid var(--border); border-radius:16px; background:#fff; color:var(--text); text-decoration:none; transition:border-color .2s, transform .2s, box-shadow .2s;}
   .cs-glance a:hover, .cs-glance a:focus-visible{border-color:var(--violet); transform:translateY(-2px); box-shadow:0 14px 30px rgba(10,37,64,0.08);}
   .cs-glance .k{font-size:0.74rem; font-weight:800; letter-spacing:0.07em; text-transform:uppercase; color:var(--violet-deep);}
   .cs-glance .k::before{counter-increment:glance; content:"0" counter(glance); margin-right:8px; color:var(--faint);}
+  .cs-glance li:first-child .k::before{content:none; counter-increment:none;} /* Outcomes carries no number, so Problem to Result match the 01 to 04 section labels */
   .cs-glance span + span{font-size:0.92rem; line-height:1.5; color:#1E3350;}
   .cs-glance li:last-child a{background:var(--ink); border-color:var(--ink);}
   .cs-glance li:last-child .k{color:#fff;}
@@ -1036,7 +1040,8 @@
 
   @media (max-width:1000px){
     .cs-glance{grid-template-columns:repeat(2, minmax(0, 1fr));}
-    .cs-glance li:nth-child(3)::before{display:none;}
+    .cs-glance li:first-child{grid-column:1 / -1;}
+    .cs-glance li:nth-child(2)::before, .cs-glance li:nth-child(4)::before{display:none;}
     .cs-modes{grid-template-columns:repeat(2, minmax(0, 1fr));}
     .cs-model{grid-template-columns:repeat(3, minmax(0, 1fr)); grid-template-rows:none;}
     .cs-model .lanes{display:none;}
@@ -1073,6 +1078,7 @@
     .cs-embed-cover{display:flex; position:absolute; inset:0; z-index:1; align-items:flex-end; justify-content:center; width:100%; padding:20px; border:0; background:linear-gradient(180deg, rgba(10,37,64,0) 35%, rgba(10,37,64,0.6)); font-family:inherit; cursor:pointer;}
   }
   @media (max-width:640px){
+    .cs-outcomes{grid-template-columns:1fr;}
     .cs-glance{grid-template-columns:1fr; gap:8px;}
     .cs-glance li + li::before{display:none;}
     .cs-glance a{padding:14px 16px;}

@@ -2,14 +2,18 @@
 layout: default
 ---
 {%- comment -%}
-  One case study, read top to bottom as a pyramid: the outcome first (headline and
-  outcome figures in the coloured hero), then the four-step key line (Problem, Strategy,
-  Action, Result), then the body in that order. Everything comes from the case study's
-  file in _case_studies: title (the outcome headline), short_title, client, industry,
-  year, role, summary, art (the Work card colour: fs, health, energy, sport or saas),
-  pic (its pictogram in assets/img/work), outcomes, glance, order, share_image,
-  share_alt and optionally extra_link. The breadcrumb trail (Home / Work / short_title)
-  also goes to search engines as breadcrumb data.
+  One case study, read top to bottom as a pyramid: the outcomes opener first (the
+  outcome headline, one governing sentence and at most three outcomes, each labelled
+  with its status, in the coloured hero, which is #outcomes), then the project details
+  (with My role), then the key line (Outcomes, then Problem, Strategy, Action, Result),
+  then the body in that order. Everything comes from the case study's file in
+  _case_studies: title (the outcome headline), short_title, client, work_type (the kind
+  of work, shown in the eyebrow), industry, year, role and role_detail, summary (the
+  governing sentence), art (the Work card colour: fs, health, energy, sport or saas),
+  pic (its pictogram in assets/img/work), outcomes (value, label and status: Delivered,
+  Decided, Sized or Target), glance (outcomes, problem, strategy, action, result),
+  order, share_image, share_alt and optionally extra_link. The breadcrumb trail
+  (Home / Work / short_title) also goes to search engines as breadcrumb data.
 {%- endcomment -%}
 {%- assign studies = site.case_studies | sort: "order" %}
 {%- assign idx = 0 %}
@@ -23,14 +27,14 @@ layout: default
       <div class="wrap">
         <nav class="crumbs back glass" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/work">Work</a></li><li aria-current="page">{{ page.short_title }}</li></ol></nav>
         <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Work","item":"{{ site.url }}/work"},{"@type":"ListItem","position":3,"name":{{ page.short_title | jsonify }}}]}</script>
-        <div class="cs-hero" data-tone="dark" style="--art:var(--art-{{ page.art }})">
+        <div class="cs-hero" id="outcomes" data-tone="dark" style="--art:var(--art-{{ page.art }})">
           <img class="cs-pic" src="/assets/img/work/{{ page.pic }}.svg" width="240" height="156" alt="">
-          <p class="cs-eyebrow">Case study &middot; {{ page.client }}</p>
+          <p class="cs-eyebrow">{% if page.work_type %}{{ page.client }} &middot; {{ page.work_type }}{% else %}Case study &middot; {{ page.client }}{% endif %}</p>
           <h1>{{ page.title }}</h1>
           <p class="cs-lede">{{ page.summary }}</p>
           <dl class="cs-outcomes" aria-label="Outcomes">
-            {%- for o in page.outcomes %}
-            <div><dt>{{ o.value }}</dt><dd>{{ o.label }}</dd></div>
+            {%- for o in page.outcomes limit: 3 %}
+            <div><dt>{% if o.status %}<span class="cs-o-k">{{ o.status }}</span>{% endif %}{{ o.value }}</dt><dd>{{ o.label }}</dd></div>
             {%- endfor %}
           </dl>
         </div>
@@ -38,9 +42,10 @@ layout: default
           <div><dt>Client</dt><dd>{{ page.client }}</dd></div>
           <div><dt>Industry</dt><dd>{{ page.industry }}</dd></div>
           <div><dt>Year</dt><dd>{{ page.year }}</dd></div>
-          <div><dt>My role</dt><dd>{{ page.role }}</dd></div>
+          <div class="cs-role"><dt>My role</dt><dd>{{ page.role }}{% if page.role_detail %}<span>{{ page.role_detail }}</span>{% endif %}</dd></div>
         </dl>
         <ol class="cs-glance" aria-label="The case study at a glance">
+          <li><a href="#outcomes"><span class="k">Outcomes</span><span>{{ page.glance.outcomes }}</span></a></li>
           <li><a href="#problem"><span class="k">Problem</span><span>{{ page.glance.problem }}</span></a></li>
           <li><a href="#strategy"><span class="k">Strategy</span><span>{{ page.glance.strategy }}</span></a></li>
           <li><a href="#action"><span class="k">Action</span><span>{{ page.glance.action }}</span></a></li>
@@ -52,8 +57,8 @@ layout: default
       <div class="prose cs-prose">
 {{ content }}
         <div class="cs-ask">
-          <p><strong>Want the detail behind the numbers?</strong> The full case study includes client material, so I share it privately.</p>
-          <a class="btn-pill" href="mailto:gc@gianlucacaico.com?subject={{ 'Case study request: ' | append: page.client | append: ', ' | append: page.short_title | uri_escape }}">Request the full case study</a>
+          <p><strong>Want to go deeper?</strong> I'm happy to talk through the approach and outcomes in conversation.</p>
+          <a class="btn-pill" href="mailto:gc@gianlucacaico.com?subject={{ 'Conversation: ' | append: page.client | append: ', ' | append: page.short_title | uri_escape }}">Start a conversation</a>
         </div>
         {%- if nx and nx.url != page.url %}
         <a class="next-post" href="{{ nx.url }}">
