@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 156" width="240" height="156" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 156" width="240" height="156" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>/* Motion: only when the page asks for it with #play (never for anyone who has reduced motion on). The wave of the accent colour is hidden in the still drawing. */#play:target .ping{transform-box:fill-box; transform-origin:center; animation:ping 4.6s ease-out 1.4s infinite;}@keyframes ping{0%{opacity:0; transform:scale(1);} 12%{opacity:0.5;} 70%,100%{opacity:0; transform:scale(1.7);}}@media (prefers-reduced-motion: reduce){#play:target .ping{animation:none;}}</style>
 <defs><linearGradient id="agd-fade" gradientUnits="userSpaceOnUse" x1="10" y1="0" x2="90" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0.4"/></linearGradient></defs>
 <path d="M60 46 H92 M10 78 H92 M86 110 H120" stroke="url(#agd-fade)" stroke-width="3"/>
 <g fill="rgba(255,255,255,0.28)" stroke="rgba(255,255,255,0.5)" stroke-width="1.5">
@@ -8,7 +9,7 @@
 <rect x="114" y="44" width="12" height="4" rx="2" fill="rgba(255,255,255,0.7)"/><rect x="114" y="76" width="12" height="4" rx="2" fill="rgba(255,255,255,0.7)"/>
 <path d="M132 46 C146 46 146 78 156 78 M132 78 H156 M148 110 C154 110 150 78 156 78" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
 <rect x="156" y="18" width="22" height="120" rx="11" fill="rgba(255,138,160,0.22)" stroke="rgba(255,138,160,0.75)" stroke-width="1.5"/>
-<circle cx="167" cy="78" r="15" fill="#FF8AA0"/>
+<circle class="ping" cx="167" cy="78" r="15" fill="#FF8AA0" opacity="0"/><circle cx="167" cy="78" r="15" fill="#FF8AA0"/>
 <circle cx="167" cy="73.5" r="4" stroke="#fff" stroke-width="2.2"/><path d="M159.5 86 c1.4 -4.2 4.4 -6 7.5 -6 s6.1 1.8 7.5 6" stroke="#fff" stroke-width="2.2"/>
 <path d="M182 78 H196" stroke="#fff" stroke-width="3"/>
 <rect x="196" y="64" width="80" height="28" rx="14" fill="#fff"/>

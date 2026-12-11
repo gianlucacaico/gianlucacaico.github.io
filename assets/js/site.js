@@ -77,7 +77,7 @@
         v.classList.remove('pulse');
         void v.offsetWidth;
         if (on) v.classList.add('pulse');
-        v.querySelector('span').textContent = on ? 'Regenerated just now' : 'Rendered from the ledger';
+        v.querySelector('span').textContent = on ? 'Updated just now' : 'Drawn from the ledger';
       });
       run.textContent = on ? 'Reset' : 'Add a new store visit note';
     });
@@ -112,6 +112,7 @@
   (function(){
     var btns = document.querySelectorAll('.work-filter button');
     var cards = document.querySelectorAll('.work-card');
+    var groups = document.querySelectorAll('.work-group');
     var status = document.querySelector('.work-status');
     var labels = {fs:'financial services', health:'health', energy:'energy', sport:'sport', saas:'SaaS', services:'professional services'};
     btns.forEach(function(b){
@@ -119,6 +120,7 @@
         var f = b.getAttribute('data-filter'), shown = 0;
         btns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
         cards.forEach(function(c){ var m = f === 'all' || c.getAttribute('data-industry') === f; c.hidden = !m; if (m) shown++; });
+        groups.forEach(function(g){ g.hidden = !g.querySelector('.work-card:not([hidden])'); }); /* a group with no card left hides, heading and all */
         status.textContent = f === 'all' ? 'Showing all ' + cards.length + ' projects' : 'Showing ' + shown + ' of ' + cards.length + ' projects in ' + labels[f];
       });
     });
@@ -173,7 +175,7 @@
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var S = [
       {gate: 'Set intent', agent: 'Drafting the research plan'},
-      {gate: 'Interpret', agent: 'Classifying the claim, finding corroboration'},
+      {gate: 'Interpret', agent: 'Sorting the finding, checking its sources'},
       {gate: 'Prioritise', agent: 'Writing acceptance criteria'},
       {gate: 'Judge and craft', agent: 'Generating variants from design tokens'},
       {gate: 'Own and assure', agent: 'Drafting code and tests'},
@@ -219,7 +221,7 @@
       root.setAttribute('data-phase', p);
       gate.setAttribute('data-state', p);
       var s = S[i];
-      if (p === 'agent'){ swap(agentSwap, 'Agent: ' + s.agent); swap(gateSwap, 'Human gate: ' + s.gate); }
+      if (p === 'agent'){ swap(agentSwap, 'Agent: ' + s.agent); swap(gateSwap, 'A person decides: ' + s.gate); }
       if (p === 'wait'){ swap(agentSwap, 'Agent: ' + s.agent + ', ready for review'); swap(gateSwap, 'Awaiting sign-off: ' + s.gate); }
       if (p === 'ok'){
         swap(gateSwap, 'Approved: ' + s.gate);
@@ -343,4 +345,19 @@
     close.addEventListener('click', function(){ set(false); });
     document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && fig.classList.contains('is-full')) set(false); });
   });
+})();
+
+/* Pictograms: switch on the soft pulse drawn inside each one (the #play address), only when motion is allowed */
+(function(){
+  var pics = document.querySelectorAll('img.work-pic, img.cs-pic');
+  if (!pics.length || !window.matchMedia) return;
+  var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function set(){
+    pics.forEach(function(img){
+      var src = img.getAttribute('src').split('#')[0];
+      img.setAttribute('src', mq.matches ? src : src + '#play');
+    });
+  }
+  set();
+  if (mq.addEventListener) mq.addEventListener('change', set);
 })();

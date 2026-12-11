@@ -1,47 +1,53 @@
 ---
-title: "One flow for every client dollar, with one owner at each step"
+title: "One money flow for three brands, no longer resting on one person"
 short_title: "Follow the Cash"
 client: "Omnia"
+work_type: "Operating model redesign"
 industry: "Professional services"
 year: 2026
 last_modified_at: 2026-12-11
 role: "Operating model and service design lead"
-summary: "Three brands sold as one business but ran three ways. We traced every client dollar from resourcing to forecast, fixed the rules at the root, and let the tools already paid for carry the data."
+role_detail: "Worked with partners, engagement leads, operations, finance and divisional leaders."
+summary: "We redesigned how Omnia Enterprise's three brands move every client dollar, so the operation no longer relies on one person."
 order: 4
 art: sport
 pic: omnia-follow-the-cash
 outcomes:
-  - value: "19 → 5"
-    label: "recurring jobs on the ops lead's list"
-  - value: "8"
-    label: "steps in one money flow, one owner each"
-  - value: "6"
-    label: "manual steps moved to tools already paid for"
-  - value: "4"
-    label: "rules that fix the root causes at the source"
+  - status: "Decided"
+    value: "19 → 5"
+    label: "recurring jobs on the operations lead's list"
+  - status: "Decided"
+    value: "4 rules"
+    label: "that fix the root causes at the source, with no new tool"
+  - status: "Decided"
+    value: "1 owner"
+    label: "per step, by role, written into who does what"
 glance:
-  problem: "We sold as one business but didn't run as one. Money moved three ways, mostly by hand, through a few people."
-  strategy: "Two streams: keep the money moving now, build one way of working next. Rules first, then tools."
-  action: "Mapped the flow end to end, found five root causes, set four rules and one owner per step."
-  result: "One flow, clear owners, a lighter handover, and agents ready to do the legwork."
+  outcomes: "The operations lead's recurring jobs cut from 19 to 5, four rules agreed, and one owner per step."
+  problem: "Three brands sold as one business but moved money three ways, mostly by hand, through a few people."
+  strategy: "Fix the rules first, then let the tools already paid for carry the data between steps."
+  action: "Traced every dollar through eight steps, found five root causes, and designed the handovers."
+  result: "Agreed: one flow with clear owners. One stack across the brands comes next; AI agents are proposed, not built."
 share_image: /assets/img/share/case-omnia-follow-the-cash.jpg
-share_alt: "Omnia Follow the Cash case study: one flow for every client dollar, with one owner at each step"
+share_alt: "Omnia Follow the Cash case study: one money flow for three brands, no longer resting on one person"
 ---
 Problem
 {: .cs-step #problem}
 
 ## Three ways to move money, held together by hand
 
-Omnia Enterprise brings three brands together. Each set up projects, logged time, invoiced and reported its own way, across different tools and three sets of books.
+Omnia Enterprise's three brands each moved client money their own way, and the handovers between steps depended on a few people. Each brand set up projects, logged time, invoiced and reported differently, across different tools and three sets of books.
 
-The steps worked. The handovers between them did not. They were held together by a few people, and some of those people were about to move on.
+This was internal work for my own group: Bound is part of Omnia Enterprise, within The Omnia Collective.
+
+The steps worked. The handovers between them did not, and some of the people holding them together were about to move on. We traced the problems to five root causes.
 
 <dl class="defs">
-<div><dt>"Won" isn't defined</dt><dd>Set-up waits on mixed signals, sometimes without a signed statement of work.</dd></div>
+<div><dt>"Won" isn't defined</dt><dd>Set-up waits on mixed signals, sometimes without a signed statement of work (the signed scope).</dd></div>
 <div><dt>Tools don't join up</dt><dd>Data retyped, then re-checked by hand.</dd></div>
 <div><dt>No shared definitions</dt><dd>Three sets of numbers, added up by hand each month.</dd></div>
 <div><dt>Owned by people, not roles</dt><dd>Month end rests on one person.</dd></div>
-<div><dt>No written guardrails</dt><dd>Write-downs and work started at risk go unrecorded.</dd></div>
+<div><dt>No written guardrails</dt><dd>Write-downs (cuts to what is billed) and work started before the paperwork is signed go unrecorded.</dd></div>
 </dl>
 
 Every band-aid added a person, just as the people carrying them stepped out.
@@ -52,11 +58,13 @@ Strategy
 
 ## Fix the rules, then let the tools carry the data
 
-Rules cost nothing and need no tool. Without them, automation just speeds up three ways of working. So we split the work into two streams, and agreed one principle: automate the handover, not the judgement.
+We fixed the rules first, because automating three different ways of working only makes them faster. Rules cost nothing and need no tool.
+
+We split the work into two streams and agreed one principle: automate the handover, not the judgement. Tools move the data between steps; people still make the calls.
 
 <figure class="cs-fig">
 <div class="cs-split">
-<div class="cs-panel dark"><p class="k">Now: tactical</p><h3>Follow the Cash</h3><p>Keep the money moving, and see it, every month. Quick wins, one bench, one forecast, clean handovers.</p></div>
+<div class="cs-panel dark"><p class="k">Now: tactical</p><h3>Follow the Cash</h3><p>Keep the money moving, and see it, every month. Quick wins, one shared view of who is free, one forecast, clean handovers.</p></div>
 <div class="cs-panel"><p class="k">Next: strategic</p><h3>One way of working</h3><p>One set of tools, one set of rules, one way in for the next team. What works in the tactical stream becomes the standard.</p></div>
 </div>
 </figure>
@@ -66,7 +74,9 @@ Action
 
 ## One question, one owner, at every step
 
-We mapped how the business sells, delivers, bills and reports as eight steps. Each step answers one question, and each has one owner by role, not by name.
+The steps worked but the handovers between them did not, so we designed the handovers.
+
+We traced every client dollar through eight steps, from resourcing to forecast. Each step answers one question, and each has one owner by role, not by name.
 
 <figure class="cs-fig cs-wide">
 <ol class="cs-stages" style="--n:8">
@@ -86,7 +96,7 @@ Four rules stopped most of the problems at the source, each one something people
 
 <dl class="defs">
 <div><dt>1. Won means ready</dt><dd>No deal is marked won without the signed statement of work, price, margin and project code.</dd></div>
-<div><dt>2. Starts at risk</dt><dd>Partners approve within written limits, leadership above them, and every approval is logged.</dd></div>
+<div><dt>2. Starts at risk</dt><dd>For work that starts before the paperwork is signed, partners approve within written limits, leadership above them, and every approval is logged.</dd></div>
 <div><dt>3. Write-downs on record</dt><dd>Hours stay on billable codes; write-downs happen at invoicing, by people with the permission.</dd></div>
 <div><dt>4. A backup for every month end</dt><dd>One named, trained backup per brand, with each month-end process written down first.</dd></div>
 </dl>
@@ -102,33 +112,41 @@ Then we shared out the work one person had been carrying, so nobody holds it alo
 
 Before go-live, we walked a real deal through every step to find the kinks to fix before it signed.
 
-With the rules in place, agents can take on the legwork, on the stack the business already owns.
+**Proposed next step, not yet built.** With the rules in place, AI agents could take on the legwork, using the tools the business already owns.
 
 <figure class="cs-fig cs-wide">
 <div class="cs-board">
-<div class="cs-board-head"><p>Apps connect, agents prepare, people approve</p></div>
+<div class="cs-board-head"><p>Proposed next step: apps connect, agents prepare, people approve</p></div>
 <ol class="cs-stages" style="--n:4">
-<li><b>Resourcing</b><span class="q">A staffing agent proposes the best-fit team</span><em class="move">A partner approves the team</em></li>
-<li><b>Set up</b><span class="q">A set-up agent builds the project from the signed scope</span><em class="move">Operations approves the set-up</em></li>
-<li><b>Invoice</b><span class="q">A billing agent checks each draft against scope and budget</span><em class="move">The client lead clears exceptions</em></li>
-<li><b>Forecast</b><span class="q">A forecast agent drafts the monthly commentary</span><em class="move">Leaders test scenarios and decide</em></li>
+<li><b>Resourcing</b><span class="q">A staffing agent would propose the best-fit team</span><em class="move">A partner approves the team</em></li>
+<li><b>Set up</b><span class="q">A set-up agent would build the project from the signed scope</span><em class="move">Operations approves the set-up</em></li>
+<li><b>Invoice</b><span class="q">A billing agent would check each draft against scope and budget</span><em class="move">The client lead clears exceptions</em></li>
+<li><b>Forecast</b><span class="q">A forecast agent would draft the monthly commentary</span><em class="move">Leaders test scenarios and decide</em></li>
 </ol>
 <ul class="cs-key"><li class="move">A person stays in the loop</li></ul>
 </div>
-<figcaption>The art of the possible: agents do the legwork; a person checks, approves and decides.</figcaption>
+<figcaption>Proposed, not built: agents would do the legwork, and a person would check, approve and decide.</figcaption>
 </figure>
 
 Result
 {: .cs-step #result}
 
-## Run as one business: every dollar counted once
+## One flow to follow, with an owner at every step
 
-The money has one flow to follow, with a clear owner and tool at each step, and two handoffs that have to be clean: a win that arrives complete, and hours that arrive approved. Get those right and the rest follows.
+**Status: the new flow, rules and owners are agreed. One stack across all three brands comes next.**
 
-<div class="cs-compare">
-<div><span>Ops lead's list</span><p><s>19</s><i>→</i>5</p><em>recurring jobs</em></div>
-<div><span>Manual steps</span><p>6</p><em>moved to tools already paid for, no new build</em></div>
-<div><span>Owners</span><p>1</p><em>per step, written into who does what</em></div>
-</div>
+The money has one flow to follow, with a clear owner and tool at each step. Two handoffs have to be clean: a win that arrives complete, and hours that arrive approved. Get those right and the rest follows.
 
-The tactical stream proves what works. The same flow, labels and rules become the standard for one stack across all three brands.
+<figure class="cs-fig">
+<table class="cs-ledger">
+<tr><th>What changed</th><th>Status</th></tr>
+<tr><td>Four rules that fix the root causes at the source</td><td><span class="t">Agreed</span></td></tr>
+<tr><td>One owner per step, by role</td><td><span class="t">Agreed</span></td></tr>
+<tr><td>The operations lead's recurring jobs, cut from 19 to 5</td><td><span class="t">Agreed</span></td></tr>
+<tr><td>One stack and one set of rules across all three brands</td><td><span class="t h">Next stream</span></td></tr>
+<tr><td>AI agents for resourcing, set-up, invoicing and forecasting</td><td><span class="t h">Proposed, not built</span></td></tr>
+</table>
+<figcaption>What is agreed, what comes next, and what is only proposed.</figcaption>
+</figure>
+
+**What's next:** the tactical stream proves what works. The same flow, labels and rules then become the standard for one stack across all three brands.
