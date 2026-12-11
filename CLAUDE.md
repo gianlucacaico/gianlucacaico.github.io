@@ -124,7 +124,7 @@ Every page is `<!DOCTYPE html>` from `_layouts/default.html`: head (`_includes/h
 
 The footer's site map links to `#record`, `#practice`, `#timeline` and `#credentials` by their headings: if a section's id or heading changes, update `_includes/footer.html` too (the page check fails on a link with no target).
 
-**Work** (`work.html`, `<main id="view-work">`): `.page-head` with the animated `#ix` "From one insight to production" panel, then a filter `.seg.work-filter` (counts in `<small>`) and `.work-grid` of `.work-card`s (`data-industry="fs|health|energy|sport|saas"`; in `.work-art`: the `--art` industry colour, the project's pictogram `img.work-pic` filling the right side, the client name as text in `.big` top left, and the industry and year as plain text in `p.work-meta` bottom left; then a "Read the case study" link to `/work/<slug>` where a case study exists, otherwise a "Request the case study" mailto link). The two Omnia cards share the `--art-sport` colour and a "Professional services" filter (`data-industry="services"`).
+**Work** (`work.html`, `<main id="view-work">`): `.page-head` with the animated `#ix` "From one insight to production" panel, then a filter `.seg.work-filter` (counts in `<small>`) and `.work-grid` of `.work-card`s (`data-industry="fs|health|energy|sport|saas"`; in `.work-art`: the `--art` industry colour, the project's pictogram `img.work-pic` filling the right side, the client name as text in `.big` top left, and the industry and year as plain text in `p.work-meta` bottom left; then a "Read the case study" orange button (`a.work-cta.work-cta-read`) to `/work/<slug>` where a case study exists, otherwise a "Request the case study" mailto link as violet text (`a.work-cta`)). The two Omnia cards share the `--art-sport` colour and a "Professional services" filter (`data-industry="services"`).
 
 **Case studies** (`_case_studies/*.md` with `_layouts/case-study.html`, `<main id="case-<slug>">`, `nav: work` automatically): `header.cs-head` (breadcrumb trail Home / Work / `short_title`, also given to search engines), `.cs-hero` (the card's `--art` colour and pictogram, eyebrow, h1 title, `summary`, then `dl.cs-outcomes` from `outcomes`), `dl.cs-meta` (client, industry, year, role), `ol.cs-glance` (four cards from `glance`, linking to the sections), the `.prose.cs-prose` body, `.cs-ask` (mailto for the full case study), `.next-post` (next case study by `order`, wrapping round) and `.article-foot`. Link preview: `client: title` as og:title, `short_title` in the browser tab, `summary` as description, `share_image` and `share_alt` as the image.
 
@@ -186,7 +186,7 @@ A pull quote paragraph.
 
 ### Adding a case study (one file)
 
-Create `_case_studies/<slug>.md` and link its Work card's button to `/work/<slug>` ("Read the case study &rarr;", with `aria-label="Read the <client> case study"`). The sitemap, next-case-study links and link preview update themselves.
+Create `_case_studies/<slug>.md` and turn its Work card's link into the orange button: `<a class="work-cta work-cta-read" href="/work/<slug>" aria-label="Read the <client> case study">Read the case study &rarr;</a>`. The sitemap, next-case-study links and link preview update themselves.
 
 ```markdown
 ---
@@ -258,6 +258,7 @@ Images: photos live in `assets/img/` and are linked with absolute paths (`/asset
 ### Reusable components (use these, do not invent new ones)
 
 - Buttons: `.btn-pill` (violet primary), `.btn-ghost` (glass secondary).
+- Case study links (Gianluca's rule, December 2026): "Read the case study", for a case study that is published, is always the orange button (`.work-cta-read`: `--amber` with ink text, `--amber-deep` on hover; never orange text on white, which is too faint to read). "Request the case study", for one that is not, stays the violet text link (`.work-cta`). When a card's case study is published, switch its link from one to the other.
 - Glass material: `.glass` (and `.on-dark`), with `.lens` for the sliding highlight in `.seg` and nav.
 - Section scaffold: `section.bordered > .wrap > .section-head (h2 + .count) + .section-intro`.
 - Segmented filter: `.seg.glass` with buttons `aria-pressed`, plus a `.filter-status` line. It scrolls sideways on phones, so it draws its glass on itself rather than with the `.glass` layers, which would scroll away and leave a hard edge.
