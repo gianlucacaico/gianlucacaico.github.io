@@ -7,7 +7,6 @@ industry: "Professional services"
 year: 2026
 last_modified_at: 2026-12-11
 role: "Helped sharpen the AI agents' role in Bound's model, and led it on live engagements"
-role_detail: "Team of [TBC: team size]. Worked with [TBC: Bound roles you worked with]. Decisions I owned: [TBC]."
 summary: "Bound's teams now use AI agents for the legwork and a person for every decision, so design work is faster and still traceable."
 order: 5
 art: sport
@@ -136,5 +135,3 @@ The same approach sped up other engagements too.
 </div>
 
 See it at work in [Generation Life](/work/generation-life), [NAB](/work/nab) and [Protecht](/work/protecht).
-
-**What happened next:** [TBC: what happened next, for example more Bound teams using the model].

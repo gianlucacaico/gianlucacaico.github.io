@@ -7,7 +7,7 @@ industry: "SaaS"
 year: 2026
 last_modified_at: 2026-12-11
 role: "Engagement lead, CX stream"
-role_detail: "Team of [TBC: team size]. Worked with field workers across five organisations and Protecht's product, design and engineering teams [TBC: confirm]. Decisions I owned: [TBC]."
+role_detail: "Interviewed field workers across five organisations, and set the principles for Protecht's product, design and engineering teams."
 summary: "Field workers had largely stopped using Protecht's mobile app. Now there is a renovate-not-rebuild plan to win them back, and ~$200K to fund CX."
 order: 3
 art: saas
@@ -117,10 +117,8 @@ Result
 
 ## Handed over, with clear measures of success
 
-**Status: handed over to Protecht. [TBC: build status after handover].**
+**Status: handed over to Protecht.**
 
 A clear CX value story won the funding and made CX a funded, ongoing capability rather than a one-off project. A senior team member now owns it, so the work keeps going after the engagement ends.
 
 Success measures were set up front, before any build: Net Promoter Score (NPS), SUPR-Q, customer effort and customer satisfaction. Target: halve mobile support tickets.
-
-**What happened next:** [TBC: what happened after the handover].

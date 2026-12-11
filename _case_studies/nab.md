@@ -7,7 +7,7 @@ industry: "Financial services"
 year: 2026
 last_modified_at: 2026-12-11
 role: "CX strategy lead"
-role_detail: "Team of [TBC: team size]. Worked with product, data and business teams, design and engineering squads, and incoming leaders. Decisions I owned: [TBC]."
+role_detail: "Worked with product, data and business teams, design and engineering squads, and incoming leaders."
 summary: "NAB's digital sales teams now share one plan for the whole customer journey, built into FY27 planning and held through a leadership restructure."
 order: 2
 art: fs
@@ -27,7 +27,7 @@ glance:
   problem: "No one owned the end-to-end digital sales journey, and a restructure changed the leaders mid-engagement."
   strategy: "Organise every decision around what the customer is trying to get done, end to end, and the four pillars."
   action: "One shared picture of the journey, an opportunity map, and a path from each opportunity to the backlog."
-  result: "[TBC: status]. Every pillar tied to a journey opportunity, and one source of truth through the change."
+  result: "Ongoing, with the epics in FY27 delivery backlogs. Every pillar tied to a journey opportunity, and one source of truth through the change."
 share_image: /assets/img/share/case-nab.jpg
 share_alt: "NAB case study: a digital sales roadmap that held through a restructure"
 ---
@@ -108,7 +108,7 @@ Result
 
 ## One plan teams kept using when leaders changed
 
-**Status: [TBC: for example epics in delivery].**
+**Status: ongoing. I am still leading the work, and the epics are in NAB's FY27 delivery backlogs.**
 
 Digital sales moved from disconnected projects to one connected experience. All four strategic pillars are now tied to a real journey opportunity.
 
@@ -116,5 +116,3 @@ Digital sales moved from disconnected projects to one connected experience. All 
 {: .pull}
 
 The sequenced epics fed straight into NAB's FY27 planning, funding and delivery backlogs. When new leaders arrived, they inherited one source of truth instead of starting again.
-
-**What happened next:** [TBC: what happened after the roadmap went into planning].

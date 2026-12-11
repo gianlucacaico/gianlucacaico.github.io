@@ -7,13 +7,13 @@ industry: "Professional services"
 year: 2026
 last_modified_at: 2026-12-11
 role: "Operating model and service design lead"
-role_detail: "Team of [TBC: team size]. Worked with partners, engagement leads, operations, finance and divisional leaders. Decisions I owned: [TBC]."
+role_detail: "Worked with partners, engagement leads, operations, finance and divisional leaders."
 summary: "We redesigned how Omnia Enterprise's three brands move every client dollar, so the operation no longer relies on one person."
 order: 4
 art: sport
 pic: omnia-follow-the-cash
 outcomes:
-  - status: "[TBC: Delivered or Decided]"
+  - status: "Decided"
     value: "19 → 5"
     label: "recurring jobs on the operations lead's list"
   - status: "Decided"
@@ -27,7 +27,7 @@ glance:
   problem: "Three brands sold as one business but moved money three ways, mostly by hand, through a few people."
   strategy: "Fix the rules first, then let the tools already paid for carry the data between steps."
   action: "Traced every dollar through eight steps, found five root causes, and designed the handovers."
-  result: "[TBC: status]. One flow with clear owners. AI agents are a proposed next step, not yet built."
+  result: "Agreed: one flow with clear owners. One stack across the brands comes next; AI agents are proposed, not built."
 share_image: /assets/img/share/case-omnia-follow-the-cash.jpg
 share_alt: "Omnia Follow the Cash case study: one money flow for three brands, no longer resting on one person"
 ---
@@ -112,7 +112,7 @@ Then we shared out the work one person had been carrying, so nobody holds it alo
 
 Before go-live, we walked a real deal through every step to find the kinks to fix before it signed.
 
-**Proposed next step, not yet built.** With the rules in place, AI agents could take on the legwork, using the tools the business already owns. [TBC: confirm none of this is live.]
+**Proposed next step, not yet built.** With the rules in place, AI agents could take on the legwork, using the tools the business already owns.
 
 <figure class="cs-fig cs-wide">
 <div class="cs-board">
@@ -133,21 +133,20 @@ Result
 
 ## One flow to follow, with an owner at every step
 
-**Status: [TBC: what is live and what is designed].**
+**Status: the new flow, rules and owners are agreed. One stack across all three brands comes next.**
 
 The money has one flow to follow, with a clear owner and tool at each step. Two handoffs have to be clean: a win that arrives complete, and hours that arrive approved. Get those right and the rest follows.
 
 <figure class="cs-fig">
 <table class="cs-ledger">
 <tr><th>What changed</th><th>Status</th></tr>
-<tr><td>Four rules that fix the root causes at the source</td><td><span class="t">[TBC: live or designed]</span></td></tr>
-<tr><td>One owner per step, by role</td><td><span class="t">[TBC: live or designed]</span></td></tr>
-<tr><td>The operations lead's recurring jobs, cut from 19 to 5</td><td><span class="t">[TBC: live or designed]</span></td></tr>
-<tr><td>Six manual steps moved to tools already paid for, with no new build</td><td><span class="t">[TBC: live or designed]</span></td></tr>
+<tr><td>Four rules that fix the root causes at the source</td><td><span class="t">Agreed</span></td></tr>
+<tr><td>One owner per step, by role</td><td><span class="t">Agreed</span></td></tr>
+<tr><td>The operations lead's recurring jobs, cut from 19 to 5</td><td><span class="t">Agreed</span></td></tr>
 <tr><td>One stack and one set of rules across all three brands</td><td><span class="t h">Next stream</span></td></tr>
 <tr><td>AI agents for resourcing, set-up, invoicing and forecasting</td><td><span class="t h">Proposed, not built</span></td></tr>
 </table>
-<figcaption>What is live, what is designed, and what is still to come.</figcaption>
+<figcaption>What is agreed, what comes next, and what is only proposed.</figcaption>
 </figure>
 
-**What happened next:** the tactical stream proves what works. The same flow, labels and rules become the standard for one stack across all three brands. [TBC: confirm and update.]
+**What's next:** the tactical stream proves what works. The same flow, labels and rules then become the standard for one stack across all three brands.
