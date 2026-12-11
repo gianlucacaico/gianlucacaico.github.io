@@ -77,7 +77,7 @@
         v.classList.remove('pulse');
         void v.offsetWidth;
         if (on) v.classList.add('pulse');
-        v.querySelector('span').textContent = on ? 'Regenerated just now' : 'Rendered from the ledger';
+        v.querySelector('span').textContent = on ? 'Updated just now' : 'Drawn from the ledger';
       });
       run.textContent = on ? 'Reset' : 'Add a new store visit note';
     });
@@ -175,7 +175,7 @@
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var S = [
       {gate: 'Set intent', agent: 'Drafting the research plan'},
-      {gate: 'Interpret', agent: 'Classifying the claim, finding corroboration'},
+      {gate: 'Interpret', agent: 'Sorting the finding, checking its sources'},
       {gate: 'Prioritise', agent: 'Writing acceptance criteria'},
       {gate: 'Judge and craft', agent: 'Generating variants from design tokens'},
       {gate: 'Own and assure', agent: 'Drafting code and tests'},
